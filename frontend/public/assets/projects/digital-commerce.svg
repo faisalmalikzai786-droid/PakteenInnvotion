@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" role="img" aria-labelledby="t d">
+  <title id="t">Digital commerce project placeholder</title>
+  <desc id="d">Development placeholder. Not an approved Pakteen project photograph.</desc>
+  <rect width="660" height="400" fill="#EAF2FF"/>
+  <rect x="130" y="60" width="95" height="200" rx="14" fill="#071E45"/>
+  <rect x="140" y="78" width="75" height="155" rx="4" fill="#FFFFFF"/>
+  <rect x="152" y="95" width="50" height="40" rx="3" fill="#FFC43A" opacity="0.7"/>
+  <rect x="152" y="145" width="50" height="6" rx="2" fill="#0A3B78" opacity="0.35"/>
+  <rect x="152" y="160" width="35" height="6" rx="2" fill="#8EB9ED"/>
+  <rect x="250" y="80" width="95" height="200" rx="14" fill="#0A3B78"/>
+  <rect x="260" y="98" width="75" height="155" rx="4" fill="#F7F9FD"/>
+  <rect x="272" y="115" width="50" height="50" rx="3" fill="#2378BC" opacity="0.45"/>
+  <rect x="272" y="180" width="50" height="6" rx="2" fill="#071E45" opacity="0.3"/>
+  <rect x="370" y="70" width="95" height="200" rx="14" fill="#071E45"/>
+  <rect x="380" y="88" width="75" height="155" rx="4" fill="#FFFFFF"/>
+  <rect x="392" y="105" width="50" height="35" rx="3" fill="#8EB9ED"/>
+  <rect x="392" y="155" width="50" height="6" rx="2" fill="#FFC43A"/>
+  <rect x="445" y="90" width="95" height="200" rx="14" fill="#0A3B78" opacity="0.9"/>
+  <rect x="455" y="108" width="75" height="155" rx="4" fill="#EAF2FF"/>
+  <rect x="467" y="125" width="50" height="45" rx="3" fill="#071E45" opacity="0.25"/>
+  <rect x="0" y="360" width="660" height="40" fill="#071E45" opacity="0.88"/>
+  <text x="330" y="385" text-anchor="middle" fill="#FFD86A" font-family="system-ui,sans-serif" font-size="13" font-weight="600">DEV PLACEHOLDER — Digital Commerce</text>
+</svg>

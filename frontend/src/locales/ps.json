@@ -1,0 +1,215 @@
+{
+  "_meta": {
+    "reviewStatus": "development-draft",
+    "note": "د پراختیا مسوده محتوا. د خپرېدو مخکې د اصلي ویونکي بیاکتنه اړینه ده."
+  },
+  "common": {
+    "companyName": "پکتین اینوویشن سنتر",
+    "logoAlt": "د پکتین اینوویشن سنتر لوګو",
+    "loading": "په بارېدو کې…",
+    "openMenu": "د نیویګېشن مینو پرانیستل",
+    "closeMenu": "د نیویګېشن مینو تړل",
+    "skipToContent": "اصلي محتوا ته تلل",
+    "language": "ژبه",
+    "selectLanguage": "ژبه غوره کړئ",
+    "comingSoonTitle": "پاڼه په پراختیا کې ده",
+    "comingSoonBody": "دا برخه د راتلونکو پړاوونو لپاره پلان شوې او لا هم شتون نلري.",
+    "backHome": "کور پاڼې ته بیرته تلل",
+    "unavailableTranslation": "دا محتوا لا هم په غوره شوې ژبه کې شتون نلري.",
+    "devContentNotice": "د پراختیا محتوا — د شرکت نه تایید شوې معلومات"
+  },
+  "theme": {
+    "light": "روښانه حالت",
+    "dark": "تیاره حالت",
+    "switchToDark": "تیاره حالت ته بدلون",
+    "switchToLight": "روښانه حالت ته بدلون"
+  },
+  "nav": {
+    "home": "کور",
+    "about": "زموږ په اړه",
+    "services": "زموږ خدمات",
+    "portfolio": "نمونې کارونه",
+    "articles": "مقالې",
+    "contact": "اړیکه راسره ونیسئ",
+    "requestServices": "د خدماتو غوښتنه"
+  },
+  "hero": {
+    "cta": "همدا اوس غوښتنه وکړئ",
+    "slogan": "Together for a Smarter Future",
+    "sloganLine1": "Together",
+    "sloganLine2": "for a Smarter",
+    "sloganLine3": "Future",
+    "slideLabel": "اصلي بینر",
+    "paginationLabel": "د بینر سلایډونه",
+    "goToSlide": "سلایډ {{number}} ته لاړ شئ",
+    "previousSlide": "مخکینی سلایډ",
+    "nextSlide": "راتلونکی سلایډ",
+    "leadershipIconAlt": "د مشرتابه پروفایل آیکون",
+    "portraitAlt": "د مشرتابه انځور ځای ناستی — اصلي انځور اړین دی",
+    "backgroundAlt": "د دفتر شالید ځای ناستی"
+  },
+  "heroSlides": {
+    "slide1": {
+      "headlineLine1": "غواړئ ستاسو سوداګري پرمختګ وکړي؟",
+      "headlineLine2Before": "ستاسو مهالویش ",
+      "headlineLine2Highlight": "منظم شي؟",
+      "descriptionLine1": "آیا غواړئ ستاسو د حسابدارۍ پروګرامونه ښه منظم وي؟",
+      "descriptionLine2": "د پکتین اینوویشن سنتر سره، د خپلې سوداګرۍ راتلونکی هوښیار کړئ.",
+      "ctaLabel": "همدا اوس غوښتنه وکړئ",
+      "leadershipName": "[Leadership name — pending approval]",
+      "leadershipTitle": "[Title — pending approval]"
+    }
+  },
+  "notFound": {
+    "title": "پاڼه ونه موندل شوه",
+    "body": "هغه پاڼه چې تاسو غوښتلې شتون نلري یا لېږدول شوې ده.",
+    "cta": "کور ته بیرته تلل"
+  },
+  "placeholder": {
+    "title": "{{page}} — په پراختیا کې",
+    "body": "دا لار د راتلونکي پړاو لپاره ساتل شوې ده. محتوا او ډیزاین به د پړاو ۰۱ د تایید وروسته پلي شي."
+  },
+  "pages": {
+    "about": "زموږ په اړه",
+    "services": "زموږ خدمات",
+    "projects": "نمونې کارونه",
+    "articles": "مقالې",
+    "contact": "اړیکه",
+    "requestService": "د خدماتو غوښتنه",
+    "privacy": "محرمیت"
+  },
+  "home": {
+    "about": {
+      "label": "زموږ د شرکت په اړه",
+      "title": "پکتین نوښت مرکز",
+      "description": "پکتین نوښت مرکز په ۲۰۲۲ کال کې په هرات کې تاسیس شو او د نوې ډیجیټلي حل‌لارو او معلوماتي ټکنالوژۍ د خدمتونو وړاندې کولو په موخه یې خپل فعالیت پیل کړ.",
+      "imageAlt": "د پکتین د شرکت د ودانۍ انځور",
+      "imagePlaceholder": "د شرکت انځور د تایید په تمه",
+      "statisticsLabel": "د شرکت احصایې",
+      "statistics": {
+        "established": "د تاسیس کال",
+        "projects": "بریالۍ پروژې",
+        "clients": "راضي پېرودونکي"
+      }
+    },
+    "services": {
+      "label": "زموږ خدمتونه",
+      "heading": "ستاسو د سوداګرۍ د ودې لپاره جامع ډیجیټلي حل‌لارې",
+      "viewService": "{{service}} — جزئیات وګورئ",
+      "items": {
+        "software": "د سافټویر پراختیا",
+        "website": "د وېب‌سایټ پراختیا",
+        "mobile": "د موبایل اپلېکېشن پراختیا",
+        "hosting": "هاستینګ او ډومېن",
+        "email": "رسمي شرکتي برېښنالیک",
+        "branding": "ګرافیک ډیزاین او برانډ جوړونه",
+        "support": "تخنیکي ملاتړ او مشوره"
+      }
+    },
+    "technologies": {
+      "heading": "هغه ټکنالوژۍ چې موږ ورسره کار کوو",
+      "previous": "پخوانۍ ټکنالوژۍ",
+      "next": "راتلونکې ټکنالوژۍ",
+      "carouselLabel": "د ټکنالوژۍ لوګوګانې"
+    },
+    "portfolio": {
+      "label": "زموږ د کارونو بېلګې",
+      "heading": "زموږ ځینې بریالۍ پروژې",
+      "viewAll": "ټولې پروژې وګورئ",
+      "viewProject": "پروژه وګورئ: {{project}}",
+      "emptyState": "ځانګړې پروژې به د تایید وروسته دلته ښکاره شي.",
+      "placeholderLabel": "د پراختیا ځای ناستی — تایید شوې پروژه نه ده",
+      "categories": {
+        "software": "سافټویر",
+        "mobile": "موبایل",
+        "dashboard": "ډشبورډ",
+        "branding": "برانډ جوړونه",
+        "commerce": "ډیجیټل سوداګري"
+      },
+      "items": {
+        "businessSoftware": {
+          "title": "د سوداګرۍ مدیریت سافټویر",
+          "imageAlt": "د سوداګرۍ مدیریت سافټویر د پراختیا ځای ناستی مخکتنه"
+        },
+        "mobileApplication": {
+          "title": "موبایل اپلېکېشن",
+          "imageAlt": "د موبایل اپلېکېشن د پراختیا ځای ناستی مخکتنه"
+        },
+        "analyticsDashboard": {
+          "title": "تحلیلي ډشبورډ",
+          "imageAlt": "د تحلیلي ډشبورډ د پراختیا ځای ناستی مخکتنه"
+        },
+        "corporateBranding": {
+          "title": "ګرافیک ډیزاین او برانډ جوړونه",
+          "imageAlt": "د شرکتي برانډ جوړونې د پراختیا ځای ناستی مخکتنه"
+        },
+        "digitalCommerce": {
+          "title": "ډیجیټل سوداګرۍ پلیټفارم",
+          "imageAlt": "د ډیجیټل سوداګرۍ پلیټفارم د پراختیا ځای ناستی مخکتنه"
+        }
+      }
+    },
+    "testimonials": {
+      "heading": "زموږ د پېرودونکو نظرونه",
+      "previous": "پخوانی نظر",
+      "next": "راتلونکی نظر",
+      "paginationLabel": "د نظرونو سلایډونه",
+      "goToSlide": "نظر {{number}} ته لاړ شه",
+      "ratingLabel": "درجه {{rating}} له {{max}} ستورو څخه",
+      "emptyState": "د پېرودونکو نظرونه به د تایید وروسته دلته ښکاره شي.",
+      "placeholderLabel": "د پراختیا ځای ناستی — تایید شوی نظر نه دی",
+      "items": {
+        "one": {
+          "name": "[د پېرودونکي نوم — د تایید په تمه]",
+          "quote": "د ترتیب ازموینې لپاره نمونه متن. دا تایید شوی د پېرودونکي نظر نه دی."
+        },
+        "two": {
+          "name": "[د پېرودونکي نوم — د تایید په تمه]",
+          "quote": "د کاروسیل ازموینې لپاره دوهمه نمونه. دا ریښتینې تاییدیه نه ده."
+        },
+        "three": {
+          "name": "[د پېرودونکي نوم — د تایید په تمه]",
+          "quote": "د پاڼه‌بندۍ ازموینې لپاره درېیمه نمونه. د تایید شوي محتوا سره بدله کړئ."
+        }
+      }
+    },
+    "contact": {
+      "heading": "له موږ سره اړیکه ونیسئ",
+      "description": "خپلې پوښتنې، وړاندیزونه او غوښتنې موږ ته راولېږئ.",
+      "name": "ستاسو نوم",
+      "email": "ستاسو برېښنالیک",
+      "message": "ستاسو پیغام",
+      "submit": "پیغام ولېږئ",
+      "backendUnavailable": "ستاسو فورم سم دی. د پیغام لیږل به د بیک‌اینډ له نښلولو وروسته فعال شي. هیڅ پیغام نه دی لیږل شوی.",
+      "validation": {
+        "nameRequired": "مهرباني وکړئ خپل نوم ولیکئ.",
+        "nameLength": "نوم باید د ۲ او ۱۰۰ تورو ترمنځ وي.",
+        "emailRequired": "مهرباني وکړئ خپل برېښنالیک ولیکئ.",
+        "emailInvalid": "مهرباني وکړئ سم برېښنالیک ولیکئ.",
+        "messageRequired": "مهرباني وکړئ خپل پیغام ولیکئ.",
+        "messageLength": "پیغام باید د ۱۰ او ۳۰۰۰ تورو ترمنځ وي."
+      }
+    }
+  },
+  "footer": {
+    "ariaLabel": "د پاڼې پښه",
+    "usefulLinks": "ګټور لینکونه",
+    "contactInformation": "د اړیکو لارې",
+    "followUs": "موږ تعقیب کړئ",
+    "companySlogan": "Innovative Solutions for a Better Tomorrow",
+    "copyright": "© {{year}} {{company}}. ټول حقوق خوندي دي.",
+    "closingSlogan": "له پکتین سره یو هوښیار راتلونکی جوړ کړئ...",
+    "pauseWaveAnimation": "د پښې د څپې حرکت ودروئ",
+    "resumeWaveAnimation": "د پښې د څپې حرکت بیا پیل کړئ",
+    "phonePlaceholder": "تلیفون — د تایید په تمه",
+    "emailPlaceholder": "برېښنالیک — د تایید په تمه",
+    "addressPlaceholder": "پته — د تایید په تمه",
+    "socialUnavailable": "د {{platform}} لینک د تایید په تمه دی",
+    "social": {
+      "linkedin": "لینکډین",
+      "youtube": "یوټیوب",
+      "telegram": "ټیلیګرام",
+      "instagram": "انسټاګرام"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and caches
+logs/
+*.log
+npm-debug.log*
+.pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor / tooling
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj*
+*.sln
+*.sw?
+
+# Backend runtime (future)
+backend/storage/*
+!backend/storage/.gitkeep
+
+# OS
+Desktop.ini

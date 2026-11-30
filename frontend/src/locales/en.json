@@ -1,0 +1,215 @@
+{
+  "_meta": {
+    "reviewStatus": "development-draft",
+    "note": "Unreviewed development content. Native-speaker review required before launch."
+  },
+  "common": {
+    "companyName": "Pakteen Innovation Center",
+    "logoAlt": "Pakteen Innovation Center logo",
+    "loading": "Loading…",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "skipToContent": "Skip to main content",
+    "language": "Language",
+    "selectLanguage": "Select language",
+    "comingSoonTitle": "Page under development",
+    "comingSoonBody": "This section is planned for a later phase and is not available yet.",
+    "backHome": "Back to home",
+    "unavailableTranslation": "This content is not available in the selected language yet.",
+    "devContentNotice": "Development content — not verified company information"
+  },
+  "theme": {
+    "light": "Light Mode",
+    "dark": "Dark Mode",
+    "switchToDark": "Switch to Dark Mode",
+    "switchToLight": "Switch to Light Mode"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "articles": "Articles",
+    "contact": "Contact Us",
+    "requestServices": "Request Services"
+  },
+  "hero": {
+    "cta": "Request Now",
+    "slogan": "Together for a Smarter Future",
+    "sloganLine1": "Together",
+    "sloganLine2": "for a Smarter",
+    "sloganLine3": "Future",
+    "slideLabel": "Hero banner",
+    "paginationLabel": "Hero slides",
+    "goToSlide": "Go to slide {{number}}",
+    "previousSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "leadershipIconAlt": "Leadership profile icon",
+    "portraitAlt": "Leadership portrait placeholder — original photo required",
+    "backgroundAlt": "Office background placeholder"
+  },
+  "heroSlides": {
+    "slide1": {
+      "headlineLine1": "Want your business to grow?",
+      "headlineLine2Before": "Want your schedule ",
+      "headlineLine2Highlight": "organized?",
+      "descriptionLine1": "Would you like your accounting systems to be well organized?",
+      "descriptionLine2": "With Pakteen Innovation Center, make your business future smarter.",
+      "ctaLabel": "Request Now",
+      "leadershipName": "[Leadership name — pending approval]",
+      "leadershipTitle": "[Title — pending approval]"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you requested does not exist or has been moved.",
+    "cta": "Return home"
+  },
+  "placeholder": {
+    "title": "{{page}} — under development",
+    "body": "This page route is reserved for a future phase. Content and design will be implemented after Phase 01 approval."
+  },
+  "pages": {
+    "about": "About Us",
+    "services": "Services",
+    "projects": "Portfolio",
+    "articles": "Articles",
+    "contact": "Contact Us",
+    "requestService": "Request Services",
+    "privacy": "Privacy"
+  },
+  "home": {
+    "about": {
+      "label": "About Our Company",
+      "title": "Pakteen Innovation Center",
+      "description": "Pakteen Innovation Center was established in Herat in 2022 and began its operations with the goal of providing innovative digital solutions and information technology services.",
+      "imageAlt": "Pakteen company building photograph",
+      "imagePlaceholder": "Company photograph pending",
+      "statisticsLabel": "Company statistics",
+      "statistics": {
+        "established": "Established",
+        "projects": "Successful Projects",
+        "clients": "Satisfied Clients"
+      }
+    },
+    "services": {
+      "label": "Our Services",
+      "heading": "Comprehensive Digital Solutions for Your Business Growth",
+      "viewService": "View {{service}} service details",
+      "items": {
+        "software": "Software Development",
+        "website": "Website Development",
+        "mobile": "Mobile Application Development",
+        "hosting": "Hosting & Domain",
+        "email": "Corporate Email",
+        "branding": "Graphic Design & Branding",
+        "support": "Technical Support & Consulting"
+      }
+    },
+    "technologies": {
+      "heading": "Technologies We Work With",
+      "previous": "Show previous technologies",
+      "next": "Show next technologies",
+      "carouselLabel": "Technology logos"
+    },
+    "portfolio": {
+      "label": "Our Portfolio",
+      "heading": "Some of Our Successful Projects",
+      "viewAll": "View All Projects",
+      "viewProject": "View project: {{project}}",
+      "emptyState": "Featured projects will appear here once approved.",
+      "placeholderLabel": "Development placeholder — not an approved project",
+      "categories": {
+        "software": "Software",
+        "mobile": "Mobile",
+        "dashboard": "Dashboard",
+        "branding": "Branding",
+        "commerce": "Commerce"
+      },
+      "items": {
+        "businessSoftware": {
+          "title": "Business Management Software",
+          "imageAlt": "Development placeholder preview for a business management software interface"
+        },
+        "mobileApplication": {
+          "title": "Mobile Application",
+          "imageAlt": "Development placeholder preview for a mobile application interface"
+        },
+        "analyticsDashboard": {
+          "title": "Analytics Dashboard",
+          "imageAlt": "Development placeholder preview for an analytics dashboard"
+        },
+        "corporateBranding": {
+          "title": "Graphic Design & Branding",
+          "imageAlt": "Development placeholder preview for corporate branding materials"
+        },
+        "digitalCommerce": {
+          "title": "Digital Commerce Platform",
+          "imageAlt": "Development placeholder preview for a digital commerce platform"
+        }
+      }
+    },
+    "testimonials": {
+      "heading": "Our Client Testimonials",
+      "previous": "Previous testimonial",
+      "next": "Next testimonial",
+      "paginationLabel": "Testimonial slides",
+      "goToSlide": "Go to testimonial {{number}}",
+      "ratingLabel": "Rating {{rating}} out of {{max}} stars",
+      "emptyState": "Client testimonials will appear here once approved.",
+      "placeholderLabel": "Development placeholder — not an approved review",
+      "items": {
+        "one": {
+          "name": "[Client name — pending approval]",
+          "quote": "Sample development quote for layout testing. This is not an approved customer review."
+        },
+        "two": {
+          "name": "[Client name — pending approval]",
+          "quote": "Second development fixture for carousel navigation. Not a genuine endorsement."
+        },
+        "three": {
+          "name": "[Client name — pending approval]",
+          "quote": "Third development fixture used only for pagination testing. Replace with approved content."
+        }
+      }
+    },
+    "contact": {
+      "heading": "Get in Touch With Us",
+      "description": "Send us your questions, suggestions, or requests.",
+      "name": "Your Name",
+      "email": "Your Email",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "backendUnavailable": "Your form is valid. Message delivery will become available when the backend is connected. No message has been sent.",
+      "validation": {
+        "nameRequired": "Please enter your name.",
+        "nameLength": "Name must be between 2 and 100 characters.",
+        "emailRequired": "Please enter your email address.",
+        "emailInvalid": "Please enter a valid email address.",
+        "messageRequired": "Please enter your message.",
+        "messageLength": "Message must be between 10 and 3000 characters."
+      }
+    }
+  },
+  "footer": {
+    "ariaLabel": "Site footer",
+    "usefulLinks": "Useful Links",
+    "contactInformation": "Contact Information",
+    "followUs": "Follow Us",
+    "companySlogan": "Innovative Solutions for a Better Tomorrow",
+    "copyright": "© {{year}} {{company}}. All rights reserved.",
+    "closingSlogan": "Build a Smarter Future with Pakteen.",
+    "pauseWaveAnimation": "Pause footer wave animation",
+    "resumeWaveAnimation": "Resume footer wave animation",
+    "phonePlaceholder": "Phone — pending approval",
+    "emailPlaceholder": "Email — pending approval",
+    "addressPlaceholder": "Address — pending approval",
+    "socialUnavailable": "{{platform}} profile link pending approval",
+    "social": {
+      "linkedin": "LinkedIn",
+      "youtube": "YouTube",
+      "telegram": "Telegram",
+      "instagram": "Instagram"
+    }
+  }
+}

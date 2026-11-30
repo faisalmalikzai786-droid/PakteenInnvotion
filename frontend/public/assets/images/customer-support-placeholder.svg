@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="260" viewBox="0 0 220 260" role="img" aria-labelledby="t d">
+  <title id="t">Customer support illustration placeholder</title>
+  <desc id="d">Development placeholder headset and speech bubbles. Replace with the approved support illustration.</desc>
+  <defs>
+    <linearGradient id="goldBlob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD86A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F5B51C" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A3B78"/>
+      <stop offset="100%" stop-color="#071E45"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="110" cy="150" rx="88" ry="70" fill="url(#goldBlob)"/>
+  <!-- Headset band -->
+  <path d="M55 118 C55 70 165 70 165 118" fill="none" stroke="#071E45" stroke-width="14" stroke-linecap="round"/>
+  <path d="M55 118 C55 78 165 78 165 118" fill="none" stroke="#2378BC" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+  <!-- Ear cups -->
+  <rect x="38" y="108" width="34" height="52" rx="12" fill="url(#headGrad)"/>
+  <rect x="148" y="108" width="34" height="52" rx="12" fill="url(#headGrad)"/>
+  <rect x="44" y="118" width="22" height="32" rx="8" fill="#8EB9ED" opacity="0.45"/>
+  <rect x="154" y="118" width="22" height="32" rx="8" fill="#8EB9ED" opacity="0.45"/>
+  <!-- Mic arm -->
+  <path d="M48 148 C28 168 42 198 70 200" fill="none" stroke="#071E45" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="74" cy="200" r="8" fill="#2378BC"/>
+  <!-- Speech bubbles -->
+  <ellipse cx="150" cy="48" rx="34" ry="24" fill="#0A3B78"/>
+  <circle cx="136" cy="48" r="3.5" fill="#EAF2FF"/>
+  <circle cx="150" cy="48" r="3.5" fill="#EAF2FF"/>
+  <circle cx="164" cy="48" r="3.5" fill="#EAF2FF"/>
+  <ellipse cx="188" cy="78" rx="22" ry="16" fill="#2378BC"/>
+  <circle cx="180" cy="78" r="2.5" fill="#EAF2FF"/>
+  <circle cx="188" cy="78" r="2.5" fill="#EAF2FF"/>
+  <circle cx="196" cy="78" r="2.5" fill="#EAF2FF"/>
+  <ellipse cx="118" cy="72" rx="16" ry="12" fill="#8EB9ED"/>
+  <text x="110" y="248" text-anchor="middle" fill="#0A3B78" font-family="system-ui,sans-serif" font-size="9" font-weight="600">DEV PLACEHOLDER</text>
+</svg>

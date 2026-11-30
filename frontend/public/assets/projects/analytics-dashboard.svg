@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" role="img" aria-labelledby="t d">
+  <title id="t">Analytics dashboard project placeholder</title>
+  <desc id="d">Development placeholder. Not an approved Pakteen project photograph.</desc>
+  <rect width="660" height="400" fill="#071E45"/>
+  <rect x="40" y="40" width="580" height="300" rx="12" fill="#0A3B78"/>
+  <rect x="60" y="60" width="140" height="260" rx="8" fill="#061833"/>
+  <rect x="80" y="90" width="100" height="10" rx="3" fill="#8EB9ED" opacity="0.5"/>
+  <rect x="80" y="120" width="80" height="8" rx="2" fill="#FFC43A" opacity="0.7"/>
+  <rect x="80" y="145" width="90" height="8" rx="2" fill="#EAF2FF" opacity="0.25"/>
+  <rect x="80" y="165" width="70" height="8" rx="2" fill="#EAF2FF" opacity="0.2"/>
+  <rect x="220" y="60" width="180" height="120" rx="8" fill="#071E45"/>
+  <path d="M240 150 L280 120 L320 135 L380 90" fill="none" stroke="#FFC43A" stroke-width="3"/>
+  <rect x="420" y="60" width="180" height="120" rx="8" fill="#071E45"/>
+  <rect x="450" y="140" width="24" height="20" fill="#2378BC"/>
+  <rect x="485" y="120" width="24" height="40" fill="#8EB9ED"/>
+  <rect x="520" y="100" width="24" height="60" fill="#FFC43A"/>
+  <rect x="555" y="110" width="24" height="50" fill="#2378BC" opacity="0.7"/>
+  <rect x="220" y="200" width="380" height="120" rx="8" fill="#071E45"/>
+  <rect x="250" y="230" width="320" height="10" rx="3" fill="#EAF2FF" opacity="0.2"/>
+  <rect x="250" y="255" width="260" height="10" rx="3" fill="#EAF2FF" opacity="0.15"/>
+  <rect x="250" y="280" width="200" height="10" rx="3" fill="#EAF2FF" opacity="0.12"/>
+  <rect x="0" y="360" width="660" height="40" fill="#000000" opacity="0.45"/>
+  <text x="330" y="385" text-anchor="middle" fill="#FFD86A" font-family="system-ui,sans-serif" font-size="13" font-weight="600">DEV PLACEHOLDER — Analytics Dashboard</text>
+</svg>

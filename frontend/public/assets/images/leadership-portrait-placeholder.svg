@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1100" viewBox="0 0 920 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Leadership portrait placeholder</title>
+  <desc id="desc">Neutral silhouette placeholder. Replace with the approved leadership photograph. Not a real person.</desc>
+  <defs>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A3B78"/>
+      <stop offset="100%" stop-color="#071E45"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0.7" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071E45" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#071E45" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <!-- Transparent canvas so the figure blends into the hero atmosphere -->
+  <rect width="920" height="1100" fill="transparent"/>
+  <!-- Soft ambient glow behind figure -->
+  <ellipse cx="460" cy="620" rx="280" ry="360" fill="#8EB9ED" opacity="0.18"/>
+  <!-- Head -->
+  <circle cx="460" cy="310" r="118" fill="#C9D7EA"/>
+  <!-- Neck -->
+  <rect x="420" y="410" width="80" height="70" rx="20" fill="#B7C8DE"/>
+  <!-- Shoulders / suit -->
+  <path d="M180 1050 C210 720 300 560 460 540 C620 560 710 720 740 1050 Z" fill="url(#suit)"/>
+  <!-- Shirt -->
+  <path d="M430 540 L460 720 L490 540 Z" fill="#EAF2FF"/>
+  <!-- Tie suggestion -->
+  <path d="M450 545 L460 700 L470 545 Z" fill="#2378BC"/>
+  <rect width="920" height="1100" fill="url(#fade)"/>
+  <text x="460" y="90" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" opacity="0.85">PORTRAIT PLACEHOLDER</text>
+  <text x="460" y="120" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#FFD86A" opacity="0.9">Not a real person — original photo required</text>
+</svg>

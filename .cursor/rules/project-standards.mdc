@@ -1,0 +1,82 @@
+---
+description: Pakteen Innovation Center — mandatory project standards for all phases
+alwaysApply: true
+---
+
+# Pakteen Innovation Center — Project Standards
+
+## Authority
+
+- The PRD in `docs/PRD.md` (and `docs/PRD.docx`) is the primary functional specification.
+- Images in `docs/design-references/` are the primary visual specification.
+- Prefer design accuracy first, clean architecture second, functionality third.
+- One approved phase at a time. Do not continue to the next phase without explicit user instruction.
+
+## Mandatory technology stack
+
+- Frontend: HTML5, React.js (JavaScript/JSX), Tailwind CSS, Vite, React Router, i18next / react-i18next, Lucide React (or equivalent lightweight SVG icons), CSS custom properties for design tokens.
+- Backend (future): pure native PHP, REST JSON API, PDO prepared statements.
+- Database (future): MySQL, InnoDB, UTF-8 MB4.
+- Node.js is a frontend development/build tool only — not a production backend.
+- Do **not** introduce Next.js, Laravel, WordPress, TypeScript, Firebase, Supabase, or a Node.js production backend.
+
+## Multilingual and direction
+
+- Support Dari (`fa-AF`, RTL), Pashto (`ps`, RTL), and English (`en`, LTR) from the start.
+- Use locale-prefixed routes: `/fa-AF`, `/ps`, `/en`.
+- Keep HTML `lang` and `dir` synchronized with the active locale.
+- Persist language preference; URL locale is authoritative when present.
+- Preserve equivalent page/slug when switching languages.
+- Prefer logical CSS properties / Tailwind logical utilities.
+- Do not hardcode UI strings in components; use locale JSON.
+- Do not silently mix languages when a translation is missing.
+- Do not mirror logos, photographs, or non-directional icons.
+- Mark unreviewed translations as development content; native-speaker review is required before launch.
+
+## Design fidelity
+
+- Images in `docs/design-references/` are the primary visual authority for composition, color, proportion, and hierarchy.
+- Recreate approved reference compositions accurately. Do not redesign according to personal preference.
+- Permanent brand colors: deep navy, rich blue, luminous pale blue, white, and golden yellow.
+- Do **not** make muted gray, slate, or desaturated blue the dominant look.
+- Do **not** introduce purple, green, orange, or unrelated brand colors.
+- Do not use design-reference screenshots as full-page backgrounds.
+- All text, navigation, buttons, and controls must be real accessible HTML.
+- Keep brand tokens centralized in `frontend/src/styles/globals.css`.
+- Preserve typography, spacing, gradients, cards, buttons, and decorative shapes across phases.
+- Avoid excessive glassmorphism, oversized headings, unrelated decoration, heavy animation libraries, or generic AI template aesthetics.
+- Never redesign an approved section without explicit permission.
+- Compare every new homepage section against its corresponding reference image before completion.
+- Visual approval is mandatory before moving to the next phase.
+- Do not overwrite approved assets or working features.
+
+## Content integrity
+
+- Never fabricate verified company facts, executive identities, statistics, testimonials, contact details, or approved translations.
+- Treat sample/reference copy as unverified development content until client approval.
+- Missing assets must use clearly labeled placeholders and be documented in `docs/ASSET_REQUIREMENTS.md`.
+
+## Architecture
+
+- Keep presentation, content, and configuration separated.
+- Prefer small reusable React components and centralized site configuration.
+- Backend and database directories are placeholders until their phases.
+- Keep secrets out of frontend code and version control.
+
+## Security and privacy
+
+- No secrets in the repository.
+- Future PHP APIs must use prepared statements, validation, authorization, CSRF protection for state-changing admin actions, and least privilege.
+- Do not expose personal inquiry data in public APIs or logs.
+
+## Phase discipline
+
+- Implement only the currently requested phase scope.
+- Test before declaring a phase complete: install, lint, build, locale/RTL/LTR checks, keyboard/mobile menu checks, and responsive review at 375 / 390 / 768 / 1024 / 1440.
+- After completing an approved phase: STOP and wait for explicit instruction.
+- Update `docs/DEVELOPMENT_PROGRESS.md` with decisions, blockers, and test results.
+
+## Current phase gate
+
+- Phase 01 scope: architecture, Vite/React/Tailwind, design system, i18n foundation, localized routing, header/navigation, homepage hero/banner slider, initial testing, and project documentation/rules.
+- Do **not** implement remaining homepage sections, internal page designs, database migrations, PHP APIs, authentication, or the admin dashboard during Phase 01.

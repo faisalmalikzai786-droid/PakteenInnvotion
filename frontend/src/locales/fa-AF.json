@@ -1,0 +1,215 @@
+{
+  "_meta": {
+    "reviewStatus": "development-draft",
+    "note": "محتوای پیش‌نویس توسعه. بازبینی توسط گویشور بومی قبل از انتشار الزامی است."
+  },
+  "common": {
+    "companyName": "پکتین اینوویشن سنتر",
+    "logoAlt": "لوگوی پکتین اینوویشن سنتر",
+    "loading": "در حال بارگذاری…",
+    "openMenu": "باز کردن منوی ناوبری",
+    "closeMenu": "بستن منوی ناوبری",
+    "skipToContent": "پرش به محتوای اصلی",
+    "language": "زبان",
+    "selectLanguage": "انتخاب زبان",
+    "comingSoonTitle": "صفحه در حال توسعه",
+    "comingSoonBody": "این بخش برای فازهای بعدی برنامه‌ریزی شده و هنوز در دسترس نیست.",
+    "backHome": "بازگشت به صفحه اصلی",
+    "unavailableTranslation": "این محتوا هنوز به زبان انتخاب‌شده در دسترس نیست.",
+    "devContentNotice": "محتوای توسعه — اطلاعات تأییدنشده شرکت"
+  },
+  "theme": {
+    "light": "حالت روشن",
+    "dark": "حالت تاریک",
+    "switchToDark": "تغییر به حالت تاریک",
+    "switchToLight": "تغییر به حالت روشن"
+  },
+  "nav": {
+    "home": "خانه",
+    "about": "درباره ما",
+    "services": "خدمات ما",
+    "portfolio": "نمونه کارها",
+    "articles": "مقالات",
+    "contact": "تماس با ما",
+    "requestServices": "درخواست خدمات"
+  },
+  "hero": {
+    "cta": "همین حالا درخواست دهید",
+    "slogan": "Together for a Smarter Future",
+    "sloganLine1": "Together",
+    "sloganLine2": "for a Smarter",
+    "sloganLine3": "Future",
+    "slideLabel": "بنر اصلی",
+    "paginationLabel": "اسلایدهای بنر",
+    "goToSlide": "رفتن به اسلاید {{number}}",
+    "previousSlide": "اسلاید قبلی",
+    "nextSlide": "اسلاید بعدی",
+    "leadershipIconAlt": "آیکون پروفایل رهبری",
+    "portraitAlt": "جایگزین تصویر رهبری — تصویر اصلی مورد نیاز است",
+    "backgroundAlt": "جایگزین پس‌زمینه دفتر"
+  },
+  "heroSlides": {
+    "slide1": {
+      "headlineLine1": "دوست دارید تجارتتان پیشرفت کند؟",
+      "headlineLine2Before": "برنامه‌تان ",
+      "headlineLine2Highlight": "منظم شود؟",
+      "descriptionLine1": "آیا دوست دارید که برنامه‌های حسابداری‌تان نظم و ترتیب خوبی داشته باشد؟",
+      "descriptionLine2": "با پکتین انوویشن سنتر، آینده کسب‌وکار خود را هوشمند سازید.",
+      "ctaLabel": "همین حالا درخواست دهید",
+      "leadershipName": "[Leadership name — pending approval]",
+      "leadershipTitle": "[Title — pending approval]"
+    }
+  },
+  "notFound": {
+    "title": "صفحه یافت نشد",
+    "body": "صفحه‌ای که درخواست کرده‌اید وجود ندارد یا منتقل شده است.",
+    "cta": "بازگشت به خانه"
+  },
+  "placeholder": {
+    "title": "{{page}} — در حال توسعه",
+    "body": "این مسیر برای فاز بعدی رزرو شده است. محتوا و طراحی پس از تأیید فاز ۰۱ پیاده‌سازی می‌شود."
+  },
+  "pages": {
+    "about": "درباره ما",
+    "services": "خدمات ما",
+    "projects": "نمونه کارها",
+    "articles": "مقالات",
+    "contact": "تماس با ما",
+    "requestService": "درخواست خدمات",
+    "privacy": "حریم خصوصی"
+  },
+  "home": {
+    "about": {
+      "label": "درباره شرکت ما",
+      "title": "پکتین انوویشن سنتر",
+      "description": "شرکت پکتین انوویشن سنتر در سال ۲۰۲۲ در هرات تأسیس شد و با هدف ارائه راهکارهای نوین دیجیتال و خدمات فناوری اطلاعات، فعالیت خود را آغاز کرد.",
+      "imageAlt": "تصویر ساختمان شرکت پکتین",
+      "imagePlaceholder": "تصویر شرکت در انتظار تأیید",
+      "statisticsLabel": "آمار شرکت",
+      "statistics": {
+        "established": "سال تأسیس",
+        "projects": "پروژه موفق",
+        "clients": "مشتری راضی"
+      }
+    },
+    "services": {
+      "label": "خدمات ما",
+      "heading": "راهکارهای جامع دیجیتال برای رشد کسب‌وکار شما",
+      "viewService": "مشاهده جزئیات خدمت {{service}}",
+      "items": {
+        "software": "توسعه نرم‌افزار",
+        "website": "توسعه وب‌سایت",
+        "mobile": "توسعه اپلیکیشن موبایل",
+        "hosting": "هاستینگ و دامنه",
+        "email": "ایمیل رسمی شرکتی",
+        "branding": "طراحی گرافیک و برندینگ",
+        "support": "پشتیبانی فنی و مشاوره"
+      }
+    },
+    "technologies": {
+      "heading": "تکنالوژی‌هایی که با آن کار می‌کنیم",
+      "previous": "تکنالوژی‌های قبلی",
+      "next": "تکنالوژی‌های بعدی",
+      "carouselLabel": "لوگوهای تکنالوژی"
+    },
+    "portfolio": {
+      "label": "نمونه‌کارهای ما",
+      "heading": "برخی از پروژه‌های موفق ما",
+      "viewAll": "مشاهده همه پروژه‌ها",
+      "viewProject": "مشاهده پروژه: {{project}}",
+      "emptyState": "پروژه‌های ویژه پس از تأیید در اینجا نمایش داده می‌شوند.",
+      "placeholderLabel": "جایگزین توسعه — پروژه تأییدشده نیست",
+      "categories": {
+        "software": "نرم‌افزار",
+        "mobile": "موبایل",
+        "dashboard": "داشبورد",
+        "branding": "برندینگ",
+        "commerce": "تجارت دیجیتال"
+      },
+      "items": {
+        "businessSoftware": {
+          "title": "نرم‌افزار مدیریت کسب‌وکار",
+          "imageAlt": "جایگزین توسعه برای پیش‌نمایش نرم‌افزار مدیریت کسب‌وکار"
+        },
+        "mobileApplication": {
+          "title": "اپلیکیشن موبایل",
+          "imageAlt": "جایگزین توسعه برای پیش‌نمایش اپلیکیشن موبایل"
+        },
+        "analyticsDashboard": {
+          "title": "داشبورد تحلیلی",
+          "imageAlt": "جایگزین توسعه برای پیش‌نمایش داشبورد تحلیلی"
+        },
+        "corporateBranding": {
+          "title": "طراحی گرافیک و برندینگ",
+          "imageAlt": "جایگزین توسعه برای پیش‌نمایش برندینگ شرکتی"
+        },
+        "digitalCommerce": {
+          "title": "پلتفرم تجارت دیجیتال",
+          "imageAlt": "جایگزین توسعه برای پیش‌نمایش پلتفرم تجارت دیجیتال"
+        }
+      }
+    },
+    "testimonials": {
+      "heading": "نظرات مشتریان ما",
+      "previous": "نظر قبلی",
+      "next": "نظر بعدی",
+      "paginationLabel": "اسلایدهای نظرات",
+      "goToSlide": "رفتن به نظر {{number}}",
+      "ratingLabel": "امتیاز {{rating}} از {{max}} ستاره",
+      "emptyState": "نظرات مشتریان پس از تأیید در اینجا نمایش داده می‌شوند.",
+      "placeholderLabel": "جایگزین توسعه — نظر تأییدشده نیست",
+      "items": {
+        "one": {
+          "name": "[نام مشتری — در انتظار تأیید]",
+          "quote": "متن نمونه برای آزمایش چیدمان. این یک نظر تأییدشده مشتری نیست."
+        },
+        "two": {
+          "name": "[نام مشتری — در انتظار تأیید]",
+          "quote": "نمونه دوم برای آزمایش کاروسل. این تأییدیه واقعی نیست."
+        },
+        "three": {
+          "name": "[نام مشتری — در انتظار تأیید]",
+          "quote": "نمونه سوم برای آزمایش صفحه‌بندی. با محتوای تأییدشده جایگزین شود."
+        }
+      }
+    },
+    "contact": {
+      "heading": "با ما در ارتباط باشید",
+      "description": "هر سوال، پیشنهاد یا درخواست خود را برای ما ارسال کنید.",
+      "name": "نام شما",
+      "email": "ایمیل شما",
+      "message": "پیام شما",
+      "submit": "ارسال پیام",
+      "backendUnavailable": "فرم شما معتبر است. ارسال پیام پس از اتصال بک‌اند فعال می‌شود. هیچ پیامی ارسال نشده است.",
+      "validation": {
+        "nameRequired": "لطفاً نام خود را وارد کنید.",
+        "nameLength": "نام باید بین ۲ تا ۱۰۰ نویسه باشد.",
+        "emailRequired": "لطفاً ایمیل خود را وارد کنید.",
+        "emailInvalid": "لطفاً یک ایمیل معتبر وارد کنید.",
+        "messageRequired": "لطفاً پیام خود را وارد کنید.",
+        "messageLength": "پیام باید بین ۱۰ تا ۳۰۰۰ نویسه باشد."
+      }
+    }
+  },
+  "footer": {
+    "ariaLabel": "پاورقی سایت",
+    "usefulLinks": "لینک‌های مفید",
+    "contactInformation": "راه‌های ارتباطی",
+    "followUs": "ما را دنبال کنید",
+    "companySlogan": "Innovative Solutions for a Better Tomorrow",
+    "copyright": "© {{year}} {{company}}. تمامی حقوق محفوظ است.",
+    "closingSlogan": "با پکتین، آینده‌ای هوشمندتر بسازید...",
+    "pauseWaveAnimation": "توقف پویانمایی موج پاورقی",
+    "resumeWaveAnimation": "ازسرگیری پویانمایی موج پاورقی",
+    "phonePlaceholder": "شماره تماس — در انتظار تأیید",
+    "emailPlaceholder": "ایمیل — در انتظار تأیید",
+    "addressPlaceholder": "آدرس — در انتظار تأیید",
+    "socialUnavailable": "لینک {{platform}} در انتظار تأیید است",
+    "social": {
+      "linkedin": "لینکدین",
+      "youtube": "یوتیوب",
+      "telegram": "تلگرام",
+      "instagram": "اینستاگرام"
+    }
+  }
+}

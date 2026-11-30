@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Company building photograph placeholder</title>
+  <desc id="desc">Temporary architectural placeholder. Replace with the approved Pakteen building photograph. Do not treat as an official headquarters image.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8EB9ED"/>
+      <stop offset="55%" stop-color="#EAF2FF"/>
+      <stop offset="100%" stop-color="#F7F9FD"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A3B78"/>
+      <stop offset="100%" stop-color="#2378BC"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" fill="url(#sky)"/>
+  <!-- Ground -->
+  <rect x="0" y="560" width="960" height="160" fill="#D7E4F5"/>
+  <!-- Building mass -->
+  <rect x="210" y="120" width="540" height="460" fill="url(#glass)"/>
+  <rect x="240" y="150" width="480" height="400" fill="#071E45" opacity="0.18"/>
+  <!-- Window grid -->
+  <g fill="#EAF2FF" opacity="0.55">
+    <rect x="260" y="180" width="70" height="50" rx="4"/>
+    <rect x="360" y="180" width="70" height="50" rx="4"/>
+    <rect x="460" y="180" width="70" height="50" rx="4"/>
+    <rect x="560" y="180" width="70" height="50" rx="4"/>
+    <rect x="260" y="260" width="70" height="50" rx="4"/>
+    <rect x="360" y="260" width="70" height="50" rx="4"/>
+    <rect x="460" y="260" width="70" height="50" rx="4"/>
+    <rect x="560" y="260" width="70" height="50" rx="4"/>
+    <rect x="260" y="340" width="70" height="50" rx="4"/>
+    <rect x="360" y="340" width="70" height="50" rx="4"/>
+    <rect x="460" y="340" width="70" height="50" rx="4"/>
+    <rect x="560" y="340" width="70" height="50" rx="4"/>
+    <rect x="260" y="420" width="70" height="50" rx="4"/>
+    <rect x="360" y="420" width="70" height="50" rx="4"/>
+    <rect x="460" y="420" width="70" height="50" rx="4"/>
+    <rect x="560" y="420" width="70" height="50" rx="4"/>
+  </g>
+  <!-- Facade label -->
+  <rect x="330" y="500" width="300" height="40" rx="6" fill="#071E45"/>
+  <text x="480" y="527" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#FFC43A">PAKTEEN</text>
+  <text x="480" y="60" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#071E45">BUILDING PHOTO PLACEHOLDER</text>
+  <text x="480" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0A3B78">Original company photograph required</text>
+</svg>
