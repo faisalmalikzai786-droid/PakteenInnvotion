@@ -41,20 +41,13 @@ export const COMPANY = {
 };
 
 /**
- * Official brand logos — JPEG sources have solid backgrounds (not transparent).
- * Prefer transparent PNG/SVG when the client supplies them.
+ * Official brand logo — one dark-background mark for every theme.
+ * JPEG has a solid charcoal background (not transparent).
  */
 export const BRAND = {
   name: 'Pakteen Innovation Center',
-  logos: {
-    light: '/assets/logos/pakteen-logo-light.jpeg',
-    dark: '/assets/logos/pakteen-logo-dark.jpeg',
-  },
-  /* Solid JPEG matte colors — match panel/footer surfaces to avoid visible boxes */
-  logoMatte: {
-    light: '#ffffff',
-    dark: '#151a20',
-  },
+  logo: '/assets/logos/pakteen-logo.jpeg',
+  logoMatte: '#151a20',
 };
 
 export const NAV_ITEMS = [
@@ -78,10 +71,8 @@ export const ROUTES = {
 };
 
 export const ASSETS = {
-  logo: BRAND.logos.light,
-  logoLight: BRAND.logos.light,
-  logoDark: BRAND.logos.dark,
-  logoFooter: BRAND.logos.dark,
+  logo: BRAND.logo,
+  logoFooter: BRAND.logo,
   logoAltKey: 'common.logoAlt',
   leadershipPortrait: '/assets/images/leadership-portrait-placeholder.svg',
   heroBackground: '/assets/images/hero-office-placeholder.svg',

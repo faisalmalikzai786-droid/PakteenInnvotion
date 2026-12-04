@@ -200,16 +200,11 @@ html[lang='ps'] {
     @apply rounded-pill text-white shadow-nav;
   }
 
-  /* Matches official JPEG mattes — light #fff / dark #151A20 */
+  /* Matches the official logo JPEG matte in both themes */
   .logo-panel {
     border-radius: var(--radius-logo);
-    background: #ffffff;
-    box-shadow: var(--shadow-logo);
-  }
-
-  [data-theme='dark'] .logo-panel {
     background: #151a20;
-    box-shadow: 0 10px 28px rgba(0, 8, 20, 0.45);
+    box-shadow: var(--shadow-logo);
   }
 
   .footer-logo-matte {

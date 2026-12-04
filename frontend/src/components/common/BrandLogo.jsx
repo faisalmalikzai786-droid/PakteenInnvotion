@@ -1,6 +1,5 @@
 import { useTranslation } from 'react-i18next';
 import { BRAND } from '../../config/siteConfig';
-import { useTheme } from '../../hooks/useTheme';
 
 const VARIANT_CLASS = {
   header:
@@ -12,35 +11,21 @@ const VARIANT_CLASS = {
 };
 
 /**
- * Official Pakteen logo — theme-aware for header/mobile; dark asset for footer.
- * JPEG sources include solid mattes; surfaces should match BRAND.logoMatte.
+ * Official Pakteen logo. The same dark-background mark is used in every theme.
  * Do not mirror in RTL. Do not recolor or crop calligraphy.
  */
 export default function BrandLogo({
   variant = 'header',
   className = '',
-  forceTheme = null,
   loading = 'eager',
   decoding = 'async',
 }) {
   const { t } = useTranslation();
-  const { theme, isDark } = useTheme();
-
-  const resolvedTheme =
-    forceTheme === 'light' || forceTheme === 'dark'
-      ? forceTheme
-      : variant === 'footer'
-        ? 'dark'
-        : theme === 'dark' || isDark
-          ? 'dark'
-          : 'light';
-
-  const src = resolvedTheme === 'dark' ? BRAND.logos.dark : BRAND.logos.light;
   const sizeClass = VARIANT_CLASS[variant] ?? VARIANT_CLASS.header;
 
   return (
     <img
-      src={src}
+      src={BRAND.logo}
       alt={t('common.logoAlt')}
       width={variant === 'footer' ? 220 : 148}
       height={variant === 'footer' ? 160 : 112}
@@ -48,7 +33,6 @@ export default function BrandLogo({
       loading={loading}
       decoding={decoding}
       draggable={false}
-      data-logo-theme={resolvedTheme}
       data-logo-variant={variant}
     />
   );
