@@ -82,15 +82,27 @@ function HeroSlide({ slide, active, locale, dir }) {
       <div className="relative container-hero grid h-full items-end gap-2 pb-10 pt-24 sm:pb-12 sm:pt-28 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:gap-4 lg:pb-14 lg:pt-20 xl:pb-16">
         {/* Text — inline-start / right in RTL */}
         <div className="order-2 z-10 flex flex-col items-start pb-2 text-start lg:order-1 lg:pb-6 lg:ps-2 xl:ps-6">
-          <h1 className="max-w-[22rem] text-hero-title font-bold text-heading sm:max-w-md xl:max-w-lg">
+          {/*
+            Light mode places this copy on the blue field in English and on small screens.
+            Use white there. Desktop RTL keeps navy type on the pale side.
+          */}
+          <h1
+            className={`hero-copy-light max-w-[22rem] text-hero-title font-bold text-white sm:max-w-md xl:max-w-lg ${
+              dir === 'rtl' ? 'lg:text-heading lg:[text-shadow:none]' : ''
+            }`}
+          >
             <span className="block">{t(`${content}.headlineLine1`)}</span>
             <span className="mt-1 block">
               <span>{t(`${content}.headlineLine2Before`)}</span>
-              <span className="text-gold-dark">{t(`${content}.headlineLine2Highlight`)}</span>
+              <span className="text-gold">{t(`${content}.headlineLine2Highlight`)}</span>
             </span>
           </h1>
 
-          <div className="mt-4 max-w-md space-y-1.5 text-hero-body font-medium text-body-text sm:mt-5">
+          <div
+            className={`mt-4 max-w-md space-y-1.5 text-hero-body font-medium text-white/95 sm:mt-5 ${
+              dir === 'rtl' ? 'lg:text-heading/90 lg:[text-shadow:none]' : ''
+            }`}
+          >
             <p>{t(`${content}.descriptionLine1`)}</p>
             <p>{t(`${content}.descriptionLine2`)}</p>
           </div>

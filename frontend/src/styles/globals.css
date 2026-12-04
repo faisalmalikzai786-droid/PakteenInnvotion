@@ -224,6 +224,10 @@ html[lang='ps'] {
     color: var(--theme-heading);
   }
 
+  .hero-copy-light {
+    text-shadow: 0 1px 2px rgba(7, 30, 69, 0.45);
+  }
+
   .hero-slogan {
     font-family: var(--font-family-script);
     color: #ffffff;
