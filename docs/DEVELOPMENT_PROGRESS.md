@@ -2,9 +2,29 @@
 
 ## Phase status
 
-**Phase 05.5 — Premium corporate color refinement: Implemented / awaiting visual approval**
+**Phase 06.1 — About Us page: Implemented / awaiting visual approval**
 
-Homepage frontend shell is complete through H09. Phase 06 is **not** started.
+Homepage layouts are unchanged. Phase 06.2 is **not** started.
+
+## Phase 06.1 — About Us page
+
+- Route: `/:locale/about` (replaces the development placeholder)
+- Components: `PageHero`, `Breadcrumb`, `CompanyIntroduction`, `AboutStatistics`, `MissionVisionValues`, `LeadershipSection`, `TeamMemberCard`, `WhyChooseUs`, `ServiceRequestCTA`
+- Reused: `Header`, `Footer`, `FooterWave`, `CompanyBuildingFrame`, `CompanyStatistics`, `SectionLabel`, `SectionHeading`, theme tokens
+- Company introduction and statistics use the existing 2022 Herat copy and `companyOverview.js` values (2022, 150+, 500+)
+- Building photograph is still missing (`approvedSrc` is null); the organic frame shows the pending label
+- Mission, vision, values, leadership identity, and “Why Choose Pakteen” descriptions are marked development placeholders — not official claims
+- Service request button goes to the homepage contact form (`#contact-testimonials`), because the request page is not built
+- New translation keys under `aboutPage` in en, fa-AF, and ps; native-speaker review still required
+- Footer wave geometry and timing were not modified
+
+### Missing assets and approval
+
+- Official company building photograph
+- Approved leadership name, title, biography, and portrait
+- Approved mission, vision, and core values
+- Approved “Why Choose Pakteen” descriptions
+- Dari and Pashto copy for the new keys needs human review
 
 ## Phase 05.5 — Color refinement
 

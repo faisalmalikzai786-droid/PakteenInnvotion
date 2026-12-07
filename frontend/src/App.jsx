@@ -1,6 +1,7 @@
 import { Navigate, Route, Routes, useParams } from 'react-router-dom';
 import PublicLayout from './layouts/PublicLayout';
 import HomePage from './pages/HomePage';
+import AboutPage from './pages/AboutPage';
 import NotFoundPage from './pages/NotFoundPage';
 import DevPlaceholderPage from './components/common/DevPlaceholderPage';
 import { DEFAULT_LOCALE, isSupportedLocale } from './config/siteConfig';
@@ -33,7 +34,7 @@ export default function App() {
         }
       >
         <Route index element={<HomePage />} />
-        <Route path="about" element={<DevPlaceholderPage pageKey="about" />} />
+        <Route path="about" element={<AboutPage />} />
         <Route path="services" element={<DevPlaceholderPage pageKey="services" />} />
         <Route path="services/:slug" element={<DevPlaceholderPage pageKey="services" />} />
         <Route path="projects" element={<DevPlaceholderPage pageKey="projects" />} />

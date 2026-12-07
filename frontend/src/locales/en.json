@@ -110,6 +110,8 @@
       "heading": "Technologies We Work With",
       "previous": "Show previous technologies",
       "next": "Show next technologies",
+      "pause": "Pause technology animation",
+      "play": "Play technology animation",
       "carouselLabel": "Technology logos"
     },
     "portfolio": {
@@ -190,6 +192,27 @@
         "messageLength": "Message must be between 10 and 3000 characters."
       }
     }
+  },
+  "aboutPage": {
+    "metaTitle": "About Us | Pakteen Innovation Center",
+    "metaDescription": "Pakteen Innovation Center was established in Herat in 2022 and began its operations with the goal of providing innovative digital solutions and information technology services.",
+    "breadcrumbLabel": "Breadcrumb",
+    "principlesHeading": "Mission, Vision and Values",
+    "principlesNotice": "These statements are development placeholders. They are not official company information.",
+    "missionTitle": "Our Mission",
+    "visionTitle": "Our Vision",
+    "valuesTitle": "Our Core Values",
+    "pendingStatement": "Official statement pending client approval.",
+    "leadershipHeading": "Leadership and Team",
+    "leadershipNotice": "Name, position, and photograph are not yet approved.",
+    "bioPending": "Biography pending approval.",
+    "whyHeading": "Why Choose Pakteen",
+    "whyNotice": "These points are proposed for review and are not verified company claims.",
+    "whyExpertise": "Professional expertise",
+    "whyInnovation": "Innovative solutions",
+    "whyQuality": "Quality and reliability",
+    "whySupport": "Technical support",
+    "whyPending": "Approved description pending."
   },
   "footer": {
     "ariaLabel": "Site footer",

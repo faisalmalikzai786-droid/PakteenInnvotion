@@ -331,6 +331,84 @@ html[lang='ps'] {
     box-shadow: 0 0 0 3px rgba(2, 197, 253, 0.55);
   }
 
+  .technology-marquee {
+    position: relative;
+    min-width: 0;
+    flex: 1 1 auto;
+    margin-block: -6px;
+    padding-block: 6px;
+    overflow: hidden;
+    touch-action: pan-y;
+    cursor: grab;
+    outline: none;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  }
+
+  .technology-marquee:focus-visible {
+    box-shadow: 0 0 0 3px rgba(2, 197, 253, 0.55);
+    border-radius: 9999px;
+  }
+
+  .technology-marquee:active {
+    cursor: grabbing;
+  }
+
+  .technology-marquee-track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+  }
+
+  .technology-marquee-segment {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 0.5rem;
+    padding-inline-end: 0.5rem;
+  }
+
+  @media (min-width: 640px) {
+    .technology-marquee-segment {
+      gap: 0.75rem;
+      padding-inline-end: 0.75rem;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .technology-marquee-segment {
+      gap: 1rem;
+      padding-inline-end: 1rem;
+    }
+  }
+
+  .technology-logo-float {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    will-change: transform;
+  }
+
+  .technology-logo-image {
+    display: block;
+    transform: scale(1);
+    transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .technology-logo:hover .technology-logo-image {
+      transform: scale(0.8);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .technology-logo-image {
+      transition: none;
+    }
+  }
+
   /* Phase 04 — Portfolio grid & project cards */
   .portfolio-grid {
     display: grid;
@@ -511,6 +589,22 @@ html[lang='ps'] {
   .footer-brand-rule {
     border-top: 2px solid transparent;
     border-image: linear-gradient(90deg, #0049fd 0%, #02c5fd 34%, #6228fb 67%, #fe6b01 100%) 1;
+  }
+
+  .about-card {
+    border: 1px solid var(--theme-border);
+    background: var(--theme-surface-elevated);
+    border-radius: 16px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 10px rgba(21, 26, 33, 0.06);
+    transition: transform 200ms ease, border-color 200ms ease;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .about-card:hover {
+      transform: translateY(-2px);
+      border-color: color-mix(in srgb, #0049fd 28%, var(--theme-border));
+    }
   }
 }
 
