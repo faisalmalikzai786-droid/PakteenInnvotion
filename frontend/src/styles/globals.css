@@ -295,17 +295,29 @@ html[lang='ps'] {
     color: #ffffff;
   }
 
-  /* Phase 03 — Technology navy strip */
+  /* Phase 03 — Technology strip. Light mode is frosted; dark mode stays navy. */
   .technology-showcase {
     position: relative;
-    background: #151a21;
+    background: linear-gradient(115deg, #f5f8ff 0%, #dce8ff 50%, #e5f8fc 100%);
+    border: 1px solid #c8d9f5;
     border-radius: 9999px;
-    box-shadow: 0 4px 10px rgba(21, 26, 33, 0.12);
+    box-shadow:
+      0 8px 24px rgba(0, 73, 253, 0.06),
+      inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  }
+
+  .technology-showcase h2 {
+    color: #151a21;
   }
 
   [data-theme='dark'] .technology-showcase {
+    background: #151a21;
     border: 1px solid rgba(40, 67, 97, 0.85);
     box-shadow: 0 4px 14px rgba(0, 8, 20, 0.35);
+  }
+
+  [data-theme='dark'] .technology-showcase h2 {
+    color: #ffffff;
   }
 
   .technology-nav-btn {
@@ -315,15 +327,26 @@ html[lang='ps'] {
     width: 2rem;
     height: 2rem;
     border-radius: 9999px;
-    color: #ffffff;
+    color: #0049fd;
     background: transparent;
     border: none;
     cursor: pointer;
     transition: background-color var(--duration-fast) var(--ease-standard),
+      color var(--duration-fast) var(--ease-standard),
       opacity var(--duration-fast) var(--ease-standard);
   }
 
   .technology-nav-btn:hover:not(:disabled) {
+    color: #6228fb;
+    background: transparent;
+  }
+
+  [data-theme='dark'] .technology-nav-btn {
+    color: #ffffff;
+  }
+
+  [data-theme='dark'] .technology-nav-btn:hover:not(:disabled) {
+    color: #ffffff;
     background: rgba(255, 255, 255, 0.1);
   }
 

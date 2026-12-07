@@ -406,7 +406,7 @@ export default function TechnologyCarousel({ technologies }) {
 
       <button
         type="button"
-        className="sr-only focus:not-sr-only focus:absolute focus:end-11 focus:top-1/2 focus:z-[1] focus:-translate-y-1/2 focus:rounded-full focus:bg-white/15 focus:px-2.5 focus:py-1 focus:text-xs focus:font-semibold focus:text-white"
+        className="sr-only focus:not-sr-only focus:absolute focus:end-11 focus:top-1/2 focus:z-[1] focus:-translate-y-1/2 focus:rounded-full focus:bg-white/15 focus:px-2.5 focus:py-1 focus:text-xs focus:font-semibold focus:text-heading"
         aria-pressed={userPaused}
         onClick={togglePause}
       >
