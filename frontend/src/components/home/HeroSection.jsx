@@ -15,12 +15,12 @@ function LeadershipCaption({ name, title, iconAlt }) {
       dir="ltr"
     >
       <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/10">
-        <User className="h-4 w-4 text-gold" aria-hidden="true" />
+        <User className="h-4 w-4 text-cyan" aria-hidden="true" />
         <span className="sr-only">{iconAlt}</span>
       </span>
       <div className="min-w-0 text-start">
         <p className="truncate text-xs font-semibold text-white sm:text-sm">{name}</p>
-        <p className="truncate text-[0.7rem] font-medium text-gold sm:text-xs">{title}</p>
+        <p className="truncate text-[0.7rem] font-medium text-cyan sm:text-xs">{title}</p>
       </div>
     </div>
   );
@@ -52,12 +52,12 @@ function HeroBackground({ src }) {
         className="absolute inset-0"
         style={{ backgroundImage: 'var(--gradient-hero-atmosphere)' }}
       />
-      <img src={src} alt="" className="h-full w-full scale-105 object-cover opacity-55 blur-[1.5px] dark:opacity-35" />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#061833]/80 via-[#0A3B78]/45 to-transparent dark:from-[#040D1C]/90 dark:via-[#081426]/65" />
-      <div className="absolute inset-0 bg-gradient-to-l from-[#8EB9ED]/50 via-[#EAF2FF]/30 to-transparent dark:from-[#183354]/45 dark:via-[#112541]/25" />
-      <div className="absolute inset-y-0 right-0 w-[48%] bg-gradient-to-l from-[#2378BC]/55 via-[#8EB9ED]/20 to-transparent dark:from-[#1e4068]/50 dark:via-[#183354]/15" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_72%_35%,rgba(255,255,255,0.55)_0%,rgba(142,185,237,0.22)_32%,transparent_62%)] dark:bg-[radial-gradient(ellipse_at_72%_35%,rgba(142,185,237,0.12)_0%,rgba(24,51,84,0.2)_32%,transparent_62%)]" />
-      <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-[#071E45]/25 to-transparent dark:from-[#040D1C]/55" />
+      <img src={src} alt="" className="h-full w-full scale-105 object-cover opacity-25 blur-[1.5px] dark:opacity-20" />
+      <div className="absolute inset-0 bg-gradient-to-r from-white/70 via-white/35 to-transparent dark:from-[#151A21]/88 dark:via-[#151A21]/45" />
+      <div className="absolute inset-0 bg-gradient-to-l from-[#F3F6FC]/80 via-white/20 to-transparent dark:from-[#1c2840]/35 dark:via-transparent" />
+      <div className="absolute inset-y-0 right-0 w-[48%] bg-gradient-to-l from-white/50 to-transparent dark:from-[#0049FD]/10 dark:to-transparent" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_72%_35%,rgba(255,255,255,0.72)_0%,transparent_58%)] dark:bg-[radial-gradient(ellipse_at_72%_35%,rgba(0,73,253,0.12)_0%,transparent_58%)]" />
+      <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-white/40 to-transparent dark:from-[#151A21]/55" />
       <div
         className="absolute inset-x-0 bottom-0 h-20"
         style={{ backgroundImage: 'linear-gradient(to top, var(--theme-hero-fade-bottom), transparent)' }}
@@ -82,27 +82,15 @@ function HeroSlide({ slide, active, locale, dir }) {
       <div className="relative container-hero grid h-full items-end gap-2 pb-10 pt-24 sm:pb-12 sm:pt-28 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:gap-4 lg:pb-14 lg:pt-20 xl:pb-16">
         {/* Text — inline-start / right in RTL */}
         <div className="order-2 z-10 flex flex-col items-start pb-2 text-start lg:order-1 lg:pb-6 lg:ps-2 xl:ps-6">
-          {/*
-            Light mode places this copy on the blue field in English and on small screens.
-            Use white there. Desktop RTL keeps navy type on the pale side.
-          */}
-          <h1
-            className={`hero-copy-light max-w-[22rem] text-hero-title font-bold text-white sm:max-w-md xl:max-w-lg ${
-              dir === 'rtl' ? 'lg:text-heading lg:[text-shadow:none]' : ''
-            }`}
-          >
+          <h1 className="max-w-[22rem] text-hero-title font-bold text-heading sm:max-w-md xl:max-w-lg">
             <span className="block">{t(`${content}.headlineLine1`)}</span>
             <span className="mt-1 block">
               <span>{t(`${content}.headlineLine2Before`)}</span>
-              <span className="text-gold">{t(`${content}.headlineLine2Highlight`)}</span>
+              <span className="hero-highlight">{t(`${content}.headlineLine2Highlight`)}</span>
             </span>
           </h1>
 
-          <div
-            className={`mt-4 max-w-md space-y-1.5 text-hero-body font-medium text-white/95 sm:mt-5 ${
-              dir === 'rtl' ? 'lg:text-heading/90 lg:[text-shadow:none]' : ''
-            }`}
-          >
+          <div className="mt-4 max-w-md space-y-1.5 text-hero-body font-medium text-body-text sm:mt-5">
             <p>{t(`${content}.descriptionLine1`)}</p>
             <p>{t(`${content}.descriptionLine2`)}</p>
           </div>
@@ -113,7 +101,7 @@ function HeroSlide({ slide, active, locale, dir }) {
             dir="ltr"
           >
             <span>{t(`${content}.ctaLabel`)}</span>
-            <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-navy text-white">
+            <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-white">
               {/* IMAGE 02 places the circular chevron on the physical right */}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </span>
@@ -243,7 +231,7 @@ export default function HeroSection({ slides = heroSlides, autoplay = false }) {
                     aria-selected={selected}
                     aria-label={t('hero.goToSlide', { number: index + 1 })}
                     className={`h-2.5 rounded-full transition-all duration-base ${
-                      selected ? 'w-6 bg-gold' : 'w-2.5 bg-white/90 hover:bg-white'
+                      selected ? 'w-6 bg-primary' : 'w-2.5 bg-navy/25 hover:bg-navy/40 dark:bg-white/70 dark:hover:bg-white'
                     }`}
                     onClick={() => goTo(index)}
                   />

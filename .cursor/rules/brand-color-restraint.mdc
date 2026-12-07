@@ -1,0 +1,30 @@
+---
+description: Restrained application of the official Pakteen brand colors
+alwaysApply: true
+---
+
+# Official brand color restraint
+
+The official palette is fixed. Do not change these HEX values:
+
+- Pakteen Blue `#0049FD`
+- Deep Navy `#151A21`
+- Cyan `#02C5FD`
+- Purple `#6228FB`
+- Orange `#FE6B01`
+- White `#FFFFFF`
+- Mist `#F3F6FC`
+- Slate `#5A6272`
+- Line `#D9DEE8`
+
+Use White, Mist, Deep Navy, and Pakteen Blue as the dominant colors.
+
+Use Cyan as a supporting accent.
+
+Use Orange and Purple only for small details: rating stars, the thin footer brand bar, and the official logo artwork.
+
+Do not paint large buttons, cards, waves, or section backgrounds in Orange or Purple.
+
+Do not display every brand color in every section.
+
+Do not replace this palette with the earlier gold and saturated-blue treatment.

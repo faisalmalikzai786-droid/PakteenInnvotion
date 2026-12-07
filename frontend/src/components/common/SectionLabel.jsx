@@ -2,7 +2,7 @@ export default function SectionLabel({ children, tone = 'gold', className = '' }
   const toneClass =
     tone === 'navy'
       ? 'bg-navy text-white'
-      : 'bg-gradient-to-r from-gold-light via-gold to-gold-dark text-navy';
+      : 'bg-[var(--theme-label-bg)] text-[var(--theme-label-text)]';
 
   return (
     <span

@@ -91,7 +91,7 @@ export default function Footer() {
               <h2 className="footer-heading">{t('footer.contactInformation')}</h2>
               <ul className="mt-2.5 space-y-2 text-[0.75rem] text-sky-blue/95">
                 <li className="flex items-start gap-2">
-                  <Phone className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
+                  <Phone className="mt-0.5 h-3.5 w-3.5 shrink-0 text-cyan" aria-hidden="true" />
                   {CONTACT.contactVerified && CONTACT.phone ? (
                     <a href={`tel:${CONTACT.phone.replace(/\s+/g, '')}`} className="footer-link" dir="ltr">
                       {phoneDisplay}
@@ -101,7 +101,7 @@ export default function Footer() {
                   )}
                 </li>
                 <li className="flex items-start gap-2">
-                  <Mail className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
+                  <Mail className="mt-0.5 h-3.5 w-3.5 shrink-0 text-cyan" aria-hidden="true" />
                   {CONTACT.contactVerified && CONTACT.email ? (
                     <a href={`mailto:${CONTACT.email}`} className="footer-link" dir="ltr">
                       {emailDisplay}
@@ -111,7 +111,7 @@ export default function Footer() {
                   )}
                 </li>
                 <li className="flex items-start gap-2">
-                  <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
+                  <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-cyan" aria-hidden="true" />
                   <span>{addressDisplay}</span>
                 </li>
               </ul>
@@ -123,7 +123,7 @@ export default function Footer() {
                 {SOCIAL_LINKS.map((social) => {
                   const label = t(`footer.social.${social.id}`);
                   const className =
-                    'inline-flex h-8 w-8 items-center justify-center rounded-full bg-white text-navy transition-transform duration-fast focus-visible:shadow-[0_0_0_3px_rgba(255,212,106,0.55)] motion-safe:hover:-translate-y-0.5';
+                    'inline-flex h-8 w-8 items-center justify-center rounded-full bg-white text-navy transition-transform duration-fast focus-visible:shadow-[0_0_0_3px_rgba(2,197,253,0.55)] motion-safe:hover:-translate-y-0.5';
 
                   if (!social.url) {
                     return (
@@ -157,14 +157,14 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="mt-5 border-t border-gold/70 pt-3 sm:mt-6">
+          <div className="footer-brand-rule mt-5 pt-3 sm:mt-6">
             <div className="flex flex-col gap-2 text-[0.68rem] text-sky-blue/85 sm:flex-row sm:items-center sm:justify-between sm:text-[0.72rem]">
               <p dir="ltr">
                 {t('footer.copyright', { year, company: COMPANY.legalName })}
               </p>
               <p className="inline-flex items-center gap-1 sm:ms-auto">
                 <span>{t('footer.closingSlogan')}</span>
-                <Heart className="h-3 w-3 fill-[#E11D48] text-[#E11D48]" aria-hidden="true" />
+                <Heart className="h-3 w-3 fill-orange text-orange" aria-hidden="true" />
               </p>
             </div>
           </div>

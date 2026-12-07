@@ -20,7 +20,7 @@ export default function Navigation({ onNavigate, className = '' }) {
                 [
                   'inline-flex min-h-9 items-center whitespace-nowrap rounded-pill px-2.5 py-1.5 text-nav font-medium transition-colors duration-fast xl:px-3',
                   isActive
-                    ? 'bg-gold text-navy shadow-sm'
+                    ? 'bg-primary text-white shadow-sm'
                     : 'text-white hover:bg-white/10',
                 ].join(' ')
               }

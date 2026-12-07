@@ -12,12 +12,12 @@ export default function ContactTestimonialsDecor() {
     >
       <defs>
         <linearGradient id="ct-gold" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#FFD86A" stopOpacity="0.45" />
-          <stop offset="100%" stopColor="#F5B51C" stopOpacity="0.16" />
+          <stop offset="0%" stopColor="#0049FD" stopOpacity="0.08" />
+          <stop offset="100%" stopColor="#02C5FD" stopOpacity="0.04" />
         </linearGradient>
         <linearGradient id="ct-blue" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#EAF2FF" stopOpacity="0.95" />
-          <stop offset="100%" stopColor="#8EB9ED" stopOpacity="0.28" />
+          <stop offset="0%" stopColor="#F3F6FC" stopOpacity="0.95" />
+          <stop offset="100%" stopColor="#E7EEFF" stopOpacity="0.45" />
         </linearGradient>
       </defs>
       <path
@@ -30,12 +30,12 @@ export default function ContactTestimonialsDecor() {
       />
       <path
         d="M420 260 C560 220 700 300 860 250 C980 215 1100 280 1240 240 L1240 360 L420 360 Z"
-        fill="#EAF2FF"
+        fill="#F3F6FC"
         opacity="0.7"
       />
       <path
         d="M480 280 C560 255 620 310 580 340 C530 370 450 340 480 280 Z"
-        fill="#8EB9ED"
+        fill="#0049FD"
         opacity="0.22"
       />
     </svg>

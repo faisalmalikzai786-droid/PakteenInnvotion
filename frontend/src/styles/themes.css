@@ -1,99 +1,98 @@
 /**
- * Semantic theme tokens — Light Mode is the approved brand baseline.
- * Dark Mode is a midnight-blue variation. Immutable brand golds stay fixed.
- * Apply via <html data-theme="light|dark">; independent of lang/dir.
+ * Semantic theme tokens.
+ * Light Mode is White, Mist, and Deep Navy, with Pakteen Blue as the action color.
+ * Dark Mode is Deep Navy with elevated charcoal surfaces.
+ * Official brand HEX values stay in globals.css and are not redefined here.
  */
 
 :root,
 [data-theme='light'] {
   color-scheme: light;
 
-  --theme-bg: #f7f9fd;
-  --theme-bg-secondary: #f3f7fd;
+  --theme-bg: #f3f6fc;
+  --theme-bg-secondary: #e7eeff;
   --theme-surface: #ffffff;
   --theme-surface-elevated: #ffffff;
-  --theme-heading: #071e45;
-  --theme-text: #344054;
-  --theme-muted: #64748b;
-  --theme-border: #e0e7f0;
-  --theme-icon: #0a3b78;
-  --theme-decoration: #eaf2ff;
-  --theme-input: #f7f9fd;
-  --theme-input-border: rgba(10, 59, 120, 0.1);
-  --theme-footer: #071e45;
-  --theme-gold: #ffc43a;
+  --theme-heading: #151a21;
+  --theme-text: #5a6272;
+  --theme-muted: #5a6272;
+  --theme-border: #d9dee8;
+  --theme-primary: #0049fd;
+  --theme-cta: #0049fd;
+  --theme-cta-text: #ffffff;
+  --theme-icon: #0049fd;
+  --theme-accent: #02c5fd;
+  --theme-decoration: #e7eeff;
+  --theme-input: #f3f6fc;
+  --theme-input-border: #d9dee8;
+  --theme-footer: #151a21;
+  --theme-wave-primary: #0049fd;
+  --theme-wave-secondary: #02c5fd;
   --theme-wave-separator: #ffffff;
-  --theme-card-border: rgba(10, 59, 120, 0.07);
-  --theme-card-border-strong: rgba(10, 59, 120, 0.12);
-  --theme-shadow-rgb: 7, 30, 69;
-  --theme-building-blue-start: #eff5ff;
-  --theme-building-blue-end: #ceddf8;
-  --theme-stat-divider: #c5d8f0;
-  --theme-error: #b91c1c;
-  --theme-placeholder: rgba(52, 64, 84, 0.55);
+  --theme-hero-highlight: #0049fd;
+  --theme-label-bg: #e7eeff;
+  --theme-label-text: #0049fd;
+  --theme-card-border: #d9dee8;
+  --theme-card-border-strong: #d9dee8;
+  --theme-shadow-rgb: 21, 26, 33;
+  --theme-building-blue-start: #e7f6ff;
+  --theme-building-blue-end: #c9e8fb;
+  --theme-building-accent-start: #4d7dff;
+  --theme-building-accent-end: #0049fd;
+  --theme-stat-divider: #d9dee8;
+  --theme-error: #b42318;
+  --theme-placeholder: rgba(90, 98, 114, 0.62);
 
-  --theme-section-gradient: linear-gradient(180deg, #ffffff 0%, #f7f9fd 100%);
-  --theme-section-gradient-soft: linear-gradient(180deg, #ffffff 0%, #f7f9fd 50%, #f3f7fd 100%);
-  --theme-hero-atmosphere: linear-gradient(
-    100deg,
-    #061833 0%,
-    #071e45 12%,
-    #0a3b78 28%,
-    #145a9c 42%,
-    #2378bc 52%,
-    #5aa0d8 64%,
-    #8eb9ed 76%,
-    #eaf2ff 88%,
-    #ffffff 100%
-  );
-  --theme-hero-fade-bottom: rgba(255, 255, 255, 0.4);
+  --theme-section-gradient: linear-gradient(180deg, #ffffff 0%, #f3f6fc 100%);
+  --theme-section-gradient-soft: linear-gradient(180deg, #ffffff 0%, #f3f6fc 100%);
+  --theme-hero-atmosphere: linear-gradient(105deg, #f3f6fc 0%, #ffffff 46%, #eef3fb 100%);
+  --theme-hero-fade-bottom: rgba(243, 246, 252, 0.72);
 
-  --focus-ring: 0 0 0 3px rgba(35, 120, 188, 0.45);
+  --focus-ring: 0 0 0 3px rgba(0, 73, 253, 0.4);
 }
 
 [data-theme='dark'] {
   color-scheme: dark;
 
-  --theme-bg: #081426;
-  --theme-bg-secondary: #0d1c32;
-  --theme-surface: #112541;
-  --theme-surface-elevated: #172d49;
-  --theme-heading: #f1f5fc;
-  --theme-text: #bccce0;
-  --theme-muted: #91a6c3;
-  --theme-border: #284361;
-  --theme-icon: #8eb9ed;
-  --theme-decoration: #183354;
-  --theme-input: #081426;
-  --theme-input-border: #304968;
-  --theme-footer: #040d1c;
-  --theme-gold: #ffc43a;
-  --theme-wave-separator: #c5d6ea;
-  --theme-card-border: #284361;
-  --theme-card-border-strong: #304968;
-  --theme-shadow-rgb: 0, 8, 20;
-  --theme-building-blue-start: #1a3558;
-  --theme-building-blue-end: #112541;
-  --theme-stat-divider: #284361;
-  --theme-error: #f87171;
-  --theme-placeholder: rgba(145, 166, 195, 0.7);
+  --theme-bg: #151a21;
+  --theme-bg-secondary: #1c2430;
+  --theme-surface: #202834;
+  --theme-surface-elevated: #2a3444;
+  --theme-heading: #ffffff;
+  --theme-text: #d9dee8;
+  --theme-muted: #d9dee8;
+  --theme-border: #344153;
+  --theme-primary: #0049fd;
+  --theme-cta: #0049fd;
+  --theme-cta-text: #ffffff;
+  --theme-icon: #02c5fd;
+  --theme-accent: #02c5fd;
+  --theme-decoration: #243044;
+  --theme-input: #151a21;
+  --theme-input-border: #344153;
+  --theme-footer: #151a21;
+  --theme-wave-primary: #0049fd;
+  --theme-wave-secondary: #02c5fd;
+  --theme-wave-separator: #f3f6fc;
+  --theme-hero-highlight: #02c5fd;
+  --theme-label-bg: #243044;
+  --theme-label-text: #02c5fd;
+  --theme-card-border: #344153;
+  --theme-card-border-strong: #344153;
+  --theme-shadow-rgb: 0, 0, 0;
+  --theme-building-blue-start: #243044;
+  --theme-building-blue-end: #1c2430;
+  --theme-building-accent-start: #0036c4;
+  --theme-building-accent-end: #0049fd;
+  --theme-stat-divider: #344153;
+  --theme-error: #f97066;
+  --theme-placeholder: rgba(217, 222, 232, 0.62);
 
-  --theme-section-gradient: linear-gradient(180deg, #0d1c32 0%, #081426 100%);
-  --theme-section-gradient-soft: linear-gradient(180deg, #0d1c32 0%, #081426 50%, #0a1628 100%);
-  --theme-hero-atmosphere: linear-gradient(
-    100deg,
-    #040d1c 0%,
-    #081426 14%,
-    #0d1c32 28%,
-    #112541 42%,
-    #183354 56%,
-    #1e4068 70%,
-    #284361 84%,
-    #0d1c32 100%
-  );
-  --theme-hero-fade-bottom: rgba(8, 20, 38, 0.55);
+  --theme-section-gradient: linear-gradient(180deg, #1c2430 0%, #151a21 100%);
+  --theme-section-gradient-soft: linear-gradient(180deg, #1c2430 0%, #151a21 100%);
+  --theme-hero-atmosphere: linear-gradient(105deg, #10141a 0%, #151a21 42%, #1c2840 100%);
+  --theme-hero-fade-bottom: rgba(21, 26, 33, 0.72);
 
-  /* Remap page-chrome aliases used across Tailwind utilities — not brand navy/white/gold */
   --color-background: var(--theme-bg);
   --color-off-white: var(--theme-bg-secondary);
   --color-body-text: var(--theme-text);
@@ -104,12 +103,11 @@
   --color-light-blue: var(--theme-decoration);
 
   --gradient-hero-atmosphere: var(--theme-hero-atmosphere);
-  --shadow-soft: 0 14px 40px rgba(0, 8, 20, 0.35);
-  --shadow-logo: 0 10px 28px rgba(0, 8, 20, 0.4);
-  --focus-ring: 0 0 0 3px rgba(142, 185, 237, 0.45);
+  --shadow-soft: 0 14px 40px rgba(0, 0, 0, 0.28);
+  --shadow-logo: 0 10px 28px rgba(0, 0, 0, 0.35);
+  --focus-ring: 0 0 0 3px rgba(2, 197, 253, 0.45);
 }
 
-/* Restrained theme color transitions — not layout/geometry */
 @media (prefers-reduced-motion: no-preference) {
   html[data-theme] body,
   html[data-theme] .theme-transition {

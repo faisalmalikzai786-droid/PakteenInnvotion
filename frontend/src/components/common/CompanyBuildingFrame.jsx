@@ -40,12 +40,12 @@ export default function CompanyBuildingFrame({
           <stop offset="100%" stopColor="var(--theme-building-blue-end)" />
         </linearGradient>
         <linearGradient id={gold} x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#FFD86A" />
-          <stop offset="100%" stopColor="#F5B51C" />
+          <stop offset="0%" stopColor="var(--theme-building-accent-start)" />
+          <stop offset="100%" stopColor="var(--theme-building-accent-end)" />
         </linearGradient>
         <linearGradient id={sky} x1="0%" y1="0%" x2="50%" y2="100%">
-          <stop offset="0%" stopColor="#70B1ED" />
-          <stop offset="100%" stopColor="#E1F0FF" />
+          <stop offset="0%" stopColor="var(--theme-building-blue-start)" />
+          <stop offset="100%" stopColor="var(--theme-building-blue-end)" />
         </linearGradient>
         <clipPath id={clip} clipPathUnits="userSpaceOnUse">
           <path d={PHOTO_PATH} />

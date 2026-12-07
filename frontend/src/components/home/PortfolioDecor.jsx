@@ -13,8 +13,8 @@ export default function PortfolioDecor() {
     >
       <defs>
         <linearGradient id="portfolio-blue-soft" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#EAF2FF" stopOpacity="0.9" />
-          <stop offset="100%" stopColor="#8EB9ED" stopOpacity="0.18" />
+          <stop offset="0%" stopColor="#F3F6FC" stopOpacity="0.9" />
+          <stop offset="100%" stopColor="#E7EEFF" stopOpacity="0.35" />
         </linearGradient>
       </defs>
       <path
@@ -23,12 +23,12 @@ export default function PortfolioDecor() {
       />
       <path
         d="M40 250 C180 210 320 290 480 240 C640 190 820 280 980 230 C1100 195 1200 250 1240 220 L1240 360 L40 360 Z"
-        fill="#EAF2FF"
+        fill="#F3F6FC"
         opacity="0.55"
       />
       <path
         d="M1050 20 C1140 40 1180 110 1120 160 C1060 210 1000 90 1030 45 Z"
-        fill="#FFD86A"
+        fill="#0049FD"
         opacity="0.16"
       />
     </svg>

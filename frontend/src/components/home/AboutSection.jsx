@@ -28,11 +28,11 @@ export default function AboutSection() {
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_12%_18%,rgba(255,212,106,0.18)_0%,transparent_42%),radial-gradient(ellipse_at_88%_70%,color-mix(in_srgb,var(--theme-decoration)_90%,transparent)_0%,transparent_48%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_12%_18%,rgba(0,73,253,0.06)_0%,transparent_42%),radial-gradient(ellipse_at_88%_70%,color-mix(in_srgb,var(--theme-decoration)_90%,transparent)_0%,transparent_48%)]"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute -start-16 top-0 h-40 w-40 rounded-[45%_55%_60%_40%] bg-gradient-to-br from-gold-light/40 to-gold/20 blur-[1px]"
+        className="pointer-events-none absolute -start-16 top-0 h-40 w-40 rounded-[45%_55%_60%_40%] bg-gradient-to-br from-primary/10 to-cyan/10 blur-[1px]"
         aria-hidden="true"
       />
       <div

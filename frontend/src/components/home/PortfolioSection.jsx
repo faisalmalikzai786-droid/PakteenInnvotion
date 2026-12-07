@@ -55,7 +55,7 @@ export default function PortfolioSection() {
           */}
           <Link
             to={viewAllHref}
-            className="absolute end-0 top-[2.55rem] hidden items-center gap-1 text-[0.72rem] font-semibold text-heading underline decoration-heading/30 underline-offset-4 transition-colors hover:text-theme-icon hover:decoration-theme-icon/50 sm:top-[2.8rem] md:inline-flex lg:text-[0.78rem]"
+            className="absolute end-0 top-[2.55rem] hidden items-center gap-1 text-[0.72rem] font-semibold text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:text-cyan dark:text-cyan sm:top-[2.8rem] md:inline-flex lg:text-[0.78rem]"
           >
             <span>{t('home.portfolio.viewAll')}</span>
             <ArrowIcon className="h-3.5 w-3.5" strokeWidth={2.25} aria-hidden="true" />
@@ -65,7 +65,7 @@ export default function PortfolioSection() {
         <div className="mt-2 flex justify-center md:hidden">
           <Link
             to={viewAllHref}
-            className="inline-flex items-center gap-1 text-[0.72rem] font-semibold text-heading underline decoration-heading/30 underline-offset-4"
+            className="inline-flex items-center gap-1 text-[0.72rem] font-semibold text-primary underline decoration-primary/30 underline-offset-4 dark:text-cyan"
           >
             <span>{t('home.portfolio.viewAll')}</span>
             <ArrowIcon className="h-3.5 w-3.5" strokeWidth={2.25} aria-hidden="true" />

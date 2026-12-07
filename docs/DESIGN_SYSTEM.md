@@ -4,35 +4,33 @@ Visual authority: `docs/design-references/` — especially `01-header-hero.jpeg`
 
 Tokens live in `frontend/src/styles/globals.css` and map into Tailwind via `frontend/tailwind.config.js`.
 
-## Permanent brand colors
+## Official brand colors (Phase 05.5)
 
-| Token | Hex | Usage |
+| Token | Hex | Role |
 |---|---|---|
-| Navy | `#071E45` | Primary dark, headlines, leadership panel |
-| Primary | `#0A3B78` | Rich corporate blue, navy gradient start |
-| Blue | `#2378BC` | Vibrant accents, hero lighting |
-| Sky Blue | `#8EB9ED` | Luminous mid-tones |
-| Light Blue | `#EAF2FF` | Soft highlights |
-| White | `#FFFFFF` | Logo panel, contrast |
-| Gold | `#FFC43A` | Active nav, accents |
-| Gold Light | `#FFD86A` | CTA gradient start |
-| Gold Dark | `#F5B51C` | CTA gradient end / highlight phrase |
-| Text Primary | `#071E45` | Headlines |
-| Text Secondary | `#344054` | Body copy |
-| Background | `#F7F9FD` | Page canvas |
+| Pakteen Blue | `#0049FD` | Primary actions, active nav, icons, main footer wave |
+| Deep Navy | `#151A21` | Navigation, headlines, footer, technology strip |
+| Cyan | `#02C5FD` | Supporting accent, dark-mode highlights, secondary footer wave |
+| Purple | `#6228FB` | Thin brand bar only |
+| Orange | `#FE6B01` | Stars, heart, thin brand bar, logo artwork |
+| White | `#FFFFFF` | Surfaces and button text |
+| Mist | `#F3F6FC` | Page background |
+| Slate | `#5A6272` | Body text |
+| Line | `#D9DEE8` | Borders and muted footer text |
 
-**Do not** use muted gray, slate, or desaturated blue as the dominant treatment.
+Light Mode is mostly White and Mist, then Deep Navy, then Pakteen Blue. Cyan, Orange, and Purple stay small.
 
-**Do not** introduce purple, green, orange, or unrelated brand colors.
+Dark Mode uses Deep Navy `#151A21` with elevated surfaces `#202834` and `#2A3444`.
 
-## Gradients
+Semantic tokens live in `frontend/src/styles/themes.css`. Do not paint large areas with Orange or Purple.
 
-```css
---gradient-navy: linear-gradient(100deg, #0A3B78 0%, #071E45 100%);
---gradient-gold: linear-gradient(110deg, #FFD86A 0%, #FFC43A 50%, #F5B51C 100%);
-```
+## Semantic theme mapping (Phase 05.5)
 
-Hero atmosphere uses a left-to-right progression: deep navy → primary → blue → sky → light blue → white.
+Light Mode: `--theme-bg #F3F6FC`, `--theme-surface #FFFFFF`, `--theme-heading #151A21`, `--theme-text #5A6272`, `--theme-primary / --theme-cta #0049FD`, `--theme-cta-text #FFFFFF`, `--theme-icon #0049FD`, `--theme-accent #02C5FD`, `--theme-border #D9DEE8`, `--theme-footer #151A21`.
+
+Dark Mode: `--theme-bg #151A21`, `--theme-surface #202834`, `--theme-heading #FFFFFF`, `--theme-text #D9DEE8`, `--theme-primary / --theme-cta #0049FD`, `--theme-icon / --theme-accent #02C5FD`, `--theme-border #344153`, `--theme-footer #151A21`.
+
+Primary buttons use solid Pakteen Blue with white text and hover `#0036C4`. The hero light atmosphere is Mist and White. Dark Mode uses Deep Navy with a subtle blue light.
 
 ## Typography
 
@@ -45,8 +43,8 @@ Hero atmosphere uses a left-to-right progression: deep navy → primary → blue
 Hero headline guidance (Dari desktop):
 
 - Two balanced lines
-- Line 1 entirely navy
-- Line 2: navy phrase + golden highlight (`منظم شود؟`)
+- Line 1 uses the theme heading color
+- Line 2 highlight uses Pakteen Blue in Light Mode and Cyan in Dark Mode (`منظم شود؟`)
 - Structured locale fields: `headlineLine1`, `headlineLine2Before`, `headlineLine2Highlight`
 
 ## Header + hero composition
@@ -63,19 +61,19 @@ Hero headline guidance (Dari desktop):
 - Portrait on the left (RTL), naturally blended — no large rectangular image card.
 - Leadership caption card at bottom-left of the portrait area.
 - Three-line angled cursive slogan: “Together / for a Smarter / Future”.
-- Premium gold CTA with circular arrow chip.
+- Pakteen Blue CTA with white text and a circular arrow chip.
 - Soft rounded bottom edge into the page background.
 - Photographic office asset required; CSS atmosphere is temporary until supplied.
 
 ## About section (Phase 02 / 02.1)
 
-- Compact white section with soft pale-blue atmosphere and a light gold accent near the upper-left
+- Compact white section with a soft blue atmosphere
 - Physical composition for all locales: text/statistics on the **left**, building photograph on the **right**
 - Locale direction applies inside the text column; photograph is never mirrored
-- Golden pill section label (`SectionLabel`)
+- Soft blue section label (`SectionLabel`)
 - **Organic building composition** (`CompanyBuildingFrame.jsx`) — three SVG layers in one viewBox (`45 15 520 265`):
   1. Pale-blue organic background (`BLUE_PATH`)
-  2. Golden tapered upper-right accent (`GOLD_PATH`)
+  2. Pakteen Blue tapered upper-right accent (`GOLD_PATH` name retained; fill is blue)
   3. Foreground photograph clipped by `PHOTO_PATH` (`preserveAspectRatio="xMidYMid slice"`)
 - **Do not modify** the approved SVG path coordinates in `CompanyBuildingFrame.jsx`
 - Do **not** replace the organic frame with CSS `border-radius`, masks, or absolute decorative rectangles
@@ -88,10 +86,10 @@ Hero headline guidance (Dari desktop):
 - Centered **navy** section label (`SectionLabel` `tone="navy"`) — compact pill, white text
 - Centered navy heading; compact spacing below About
 - Seven compact white service cards in one desktop row (`services-grid` → 7 / 4 / 3 / 2 columns)
-- Card anatomy only: navy icon → localized title → small golden circular arrow
+- Card anatomy only: Pakteen Blue icon → localized title → Pakteen Blue circular arrow with a white icon
 - Entire card is one `Link` to `/{locale}/services/{slug}`
 - RTL physical order places Software Development on the **right**; English LTR places it on the **left**
-- Soft organic gold / pale-blue SVG decorations behind the grid (`ServicesDecor`) — never mirror logos/icons
+- Soft blue SVG decorations behind the grid (`ServicesDecor`) — never mirror logos/icons
 
 ## Technology showcase (Phase 03)
 
@@ -104,11 +102,11 @@ Hero headline guidance (Dari desktop):
 ## Portfolio section (Phase 04)
 
 - Visual authority: bottom of `docs/design-references/02-about-services-portfolio.jpeg`
-- Golden pill section label (`SectionLabel` default gold tone)
+- Soft blue section label (`SectionLabel`)
 - Centered navy heading; no subtitle
 - “View All Projects” is a compact underlined text link, absolutely positioned at logical `end` so the heading stays centered
 - Five landscape project previews: `aspect-ratio: 1.65 / 1`, radius ≈ 10px, light shadow
-- Default appearance is photograph-only; hover/focus reveals a navy gradient overlay with category, title, and small gold arrow (no layout shift)
+- Default appearance is photograph-only; hover/focus reveals a navy overlay with category, title, and a Pakteen Blue arrow (no layout shift)
 - Portfolio grid uses `dir="ltr"` to preserve physical image order across locales
 - Development placeholders are labeled and excluded from production via `getHomepageProjects()`
 
@@ -116,18 +114,18 @@ Hero headline guidance (Dari desktop):
 
 - Visual authority: `docs/design-references/03-contact-footer.jpeg`
 - Physical desktop composition (all locales): contact + support illustration on the **left**, testimonials on the **right**
-- White contact card (`.contact-card`) with navy envelope heading chip, pale inputs (`.contact-input`), full-width gold submit
+- White contact card (`.contact-card`) with a navy envelope heading chip, pale inputs (`.contact-input`), and a full-width Pakteen Blue submit button
 - Frontend validation only — never fake successful delivery; prepare for future `POST /api/v1/inquiries`
-- Testimonial card (`.testimonial-card`) with pale quote mark, centered text, gold stars, side chevrons, navy active pagination dots
+- Testimonial card (`.testimonial-card`) with a pale quote mark, centered text, orange stars, side chevrons, and Pakteen Blue pagination dots
 - Development testimonials excluded from production via `getHomepageTestimonials()`
 
 ## Footer (Phase 05)
 
-- Organic crown SVG (`FooterWave.jsx`) — single viewBox; blue left, white separator, gold right, navy join
+- Organic crown SVG (`FooterWave.jsx`) — same geometry and timing; primary wave `#0049FD`, secondary wave `#02C5FD`, light separator, Deep Navy join
 - Footer body is solid navy matching the SVG bottom (`gap = 0`)
 - Desktop four columns ≈ 35% / 20% / 24% / 21% with pale vertical separators
 - Social icons: white circles / navy glyphs; non-interactive until verified URLs exist
-- Thin gold copyright separator; dynamic year; small heart accent on closing slogan
+- Thin four-color brand bar (blue, cyan, purple, orange) above the copyright line; small orange heart on the closing slogan
 
 ## Official logos (Phase 05.3)
 
@@ -140,12 +138,12 @@ Hero headline guidance (Dari desktop):
 - Config: `BRAND` in `frontend/src/config/siteConfig.js`
 - JPEG mattes: light `#FFFFFF`, dark `#151A20` — `.logo-panel` / `.footer-logo-matte` match these so rectangular boxes do not clash
 - Never mirror logos in RTL; never recolor or crop calligraphy
-- Website navy/gold palette is independent of logo blue/cyan/purple/orange artwork
+- The site now uses the same official palette as the logo, with Orange and Purple kept to the logo artwork, stars, and the thin brand bar
 - Remaining: transparent PNG/SVG variants + dedicated favicon symbol
 
 ## Theme system (Phase 05.2)
 
-Light Mode is the approved brand baseline. Dark Mode is a midnight-blue variation of the same identity — not an invert filter.
+Light Mode is the approved brand baseline. Dark Mode is a Deep Navy variation of the same identity — not an invert filter.
 
 ### Architecture
 
@@ -167,39 +165,41 @@ Matches permanent brand colors above. Semantic aliases:
 
 | Token | Value |
 |---|---|
-| `--theme-bg` | `#F7F9FD` |
+| `--theme-bg` | `#F3F6FC` |
 | `--theme-surface` | `#FFFFFF` |
-| `--theme-heading` | `#071E45` |
-| `--theme-text` | `#344054` |
-| `--theme-decoration` | `#EAF2FF` |
-| `--theme-footer` | `#071E45` |
-| `--theme-gold` | `#FFC43A` |
+| `--theme-heading` | `#151A21` |
+| `--theme-text` | `#5A6272` |
+| `--theme-primary` | `#0049FD` |
+| `--theme-cta` | `#0049FD` |
+| `--theme-icon` | `#0049FD` |
+| `--theme-accent` | `#02C5FD` |
+| `--theme-border` | `#D9DEE8` |
+| `--theme-footer` | `#151A21` |
 
 ### Dark Mode palette
 
 | Token | Value |
 |---|---|
-| `--theme-bg` | `#081426` |
-| `--theme-bg-secondary` | `#0D1C32` |
-| `--theme-surface` | `#112541` |
-| `--theme-surface-elevated` | `#172D49` |
-| `--theme-heading` | `#F1F5FC` |
-| `--theme-text` | `#BCCCE0` |
-| `--theme-muted` | `#91A6C3` |
-| `--theme-border` | `#284361` |
-| `--theme-icon` | `#8EB9ED` |
-| `--theme-decoration` | `#183354` |
-| `--theme-input` | `#081426` |
-| `--theme-footer` | `#040D1C` |
-| `--theme-gold` | `#FFC43A` (unchanged) |
-| `--theme-wave-separator` | `#C5D6EA` |
+| `--theme-bg` | `#151A21` |
+| `--theme-bg-secondary` | `#1C2430` |
+| `--theme-surface` | `#202834` |
+| `--theme-surface-elevated` | `#2A3444` |
+| `--theme-heading` | `#FFFFFF` |
+| `--theme-text` | `#D9DEE8` |
+| `--theme-border` | `#344153` |
+| `--theme-icon` | `#02C5FD` |
+| `--theme-accent` | `#02C5FD` |
+| `--theme-cta` | `#0049FD` |
+| `--theme-footer` | `#151A21` |
+| `--theme-wave-primary` | `#0049FD` |
+| `--theme-wave-secondary` | `#02C5FD` |
 
-Immutable brand tokens (`--color-navy`, `--color-gold*`, pure white for nav/logo treatments) are **not** remapped. Page-chrome aliases (`--color-background`, body/heading text, pale/light blue) remap under `[data-theme="dark"]`.
+Official HEX tokens stay fixed. Semantic aliases remap with the theme. Orange remains available as `--color-orange` for stars and the brand bar.
 
 ### Guidance for future components
 
 1. Prefer semantic utilities: `bg-background`, `bg-surface`, `text-heading`, `text-body-text`, `text-muted`, `border-theme-border`, `text-theme-icon`, `bg-decoration`.
-2. Keep brand navy/gold/white for intentional navy strips, gold CTAs, and logo panels.
+2. Use Deep Navy for navigation, the technology strip, and the footer. Use Pakteen Blue for primary actions. Keep Orange and Purple small.
 3. Do not hardcode `#F7F9FD` / `#FFFFFF` section gradients — use `--theme-section-gradient*`.
 4. Do not change approved SVG path geometry for theme; only fills/stops that are theme-aware.
 5. Theme toggle belongs beside the language switcher; reuse `ThemeToggle`.

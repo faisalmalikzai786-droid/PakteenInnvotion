@@ -126,7 +126,7 @@ export default function FooterWave({ className = '' }) {
         className={`footer-wave ${className}`}
       >
         {/* Golden upper-right layer */}
-        <path d={GOLD_A} fill="var(--color-gold)">
+        <path d={GOLD_A} fill="var(--theme-wave-secondary)">
           {animate ? (
             <MorphAnimate
               values={`${GOLD_A};${goldB};${GOLD_A}`}
@@ -137,7 +137,7 @@ export default function FooterWave({ className = '' }) {
         </path>
 
         {/* Blue upper-left layer */}
-        <path d={BLUE_A} fill="var(--color-blue)">
+        <path d={BLUE_A} fill="var(--theme-wave-primary)">
           {animate ? (
             <MorphAnimate values={`${BLUE_A};${blueB};${BLUE_A}`} dur="4.2s" begin="0s" />
           ) : null}
@@ -161,7 +161,7 @@ export default function FooterWave({ className = '' }) {
       {animate ? (
         <button
           type="button"
-          className="footer-wave-toggle absolute bottom-1 end-2 z-[1] inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/20 bg-navy/55 text-white/90 backdrop-blur-[1px] transition-opacity duration-fast hover:bg-navy/75 focus-visible:shadow-[0_0_0_3px_rgba(255,212,106,0.55)] sm:bottom-1.5 sm:end-3"
+          className="footer-wave-toggle absolute bottom-1 end-2 z-[1] inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/20 bg-navy/55 text-white/90 backdrop-blur-[1px] transition-opacity duration-fast hover:bg-navy/75 focus-visible:shadow-[0_0_0_3px_rgba(2,197,253,0.55)] sm:bottom-1.5 sm:end-3"
           onClick={() => setPaused((value) => !value)}
           aria-pressed={paused}
           aria-labelledby={labelId}

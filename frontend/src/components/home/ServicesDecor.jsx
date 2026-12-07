@@ -13,12 +13,12 @@ export default function ServicesDecor() {
     >
       <defs>
         <linearGradient id="services-gold-soft" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#FFD86A" stopOpacity="0.42" />
-          <stop offset="100%" stopColor="#F5B51C" stopOpacity="0.18" />
+          <stop offset="0%" stopColor="#0049FD" stopOpacity="0.08" />
+          <stop offset="100%" stopColor="#02C5FD" stopOpacity="0.05" />
         </linearGradient>
         <linearGradient id="services-blue-soft" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#EAF2FF" stopOpacity="0.95" />
-          <stop offset="100%" stopColor="#8EB9ED" stopOpacity="0.28" />
+          <stop offset="0%" stopColor="#F3F6FC" stopOpacity="0.95" />
+          <stop offset="100%" stopColor="#E7EEFF" stopOpacity="0.4" />
         </linearGradient>
       </defs>
 
@@ -35,7 +35,7 @@ export default function ServicesDecor() {
       />
       <path
         d="M30 260 C90 230 140 280 110 310 C70 340 20 320 10 290 Z"
-        fill="#FFD86A"
+        fill="#0049FD"
         opacity="0.28"
       />
 
@@ -46,7 +46,7 @@ export default function ServicesDecor() {
       />
       <path
         d="M1100 220 C1160 200 1220 250 1200 300 C1170 340 1080 310 1090 260 Z"
-        fill="#FFC43A"
+        fill="#02C5FD"
         opacity="0.22"
       />
     </svg>

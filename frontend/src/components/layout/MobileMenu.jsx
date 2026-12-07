@@ -72,7 +72,7 @@ export default function MobileMenu({ open, onClose }) {
                   className={({ isActive }) =>
                     [
                       'flex min-h-11 items-center rounded-xl px-3 py-2 text-base font-medium transition-colors duration-fast',
-                      isActive ? 'bg-gold/90 text-navy' : 'text-heading hover:bg-decoration',
+                      isActive ? 'bg-primary text-white' : 'text-heading hover:bg-decoration',
                     ].join(' ')
                   }
                 >

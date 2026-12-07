@@ -2,9 +2,20 @@
 
 ## Phase status
 
-**Phase 05.3 — Official theme-aware logo integration: Implemented / awaiting visual approval**
+**Phase 05.5 — Premium corporate color refinement: Implemented / awaiting visual approval**
 
 Homepage frontend shell is complete through H09. Phase 06 is **not** started.
+
+## Phase 05.5 — Color refinement
+
+- Official palette applied with White, Mist, Deep Navy, and Pakteen Blue as the dominant colors
+- Primary buttons, active navigation, and the contact submit control use `#0049FD` with white text
+- Navigation and technology strip use solid Deep Navy `#151A21`
+- Hero light atmosphere is Mist/White; dark atmosphere stays Deep Navy
+- Footer waves: primary `#0049FD`, secondary `#02C5FD`, separator light, body `#151A21`
+- Orange and Purple limited to stars, the heart, and the thin copyright brand bar
+- Footer animation timing and SVG paths unchanged
+- Logo artwork unchanged
 
 ## Phase 05.3 — Official logos
 

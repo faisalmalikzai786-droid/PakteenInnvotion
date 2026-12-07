@@ -13,7 +13,7 @@ export default function TestimonialsSection({ headingId }) {
   return (
     <div className="flex h-full flex-col justify-center">
       <div className="mb-3 flex flex-col items-center text-center">
-        <span className="mb-1.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-gold-gradient text-navy shadow-sm">
+        <span className="mb-1.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-primary text-white shadow-sm">
           <MessageCircle className="h-3 w-3" strokeWidth={2.25} aria-hidden="true" />
         </span>
         <h3
@@ -22,7 +22,7 @@ export default function TestimonialsSection({ headingId }) {
         >
           {t('home.testimonials.heading')}
         </h3>
-        <span className="mt-1.5 h-0.5 w-10 rounded-full bg-gold/80" aria-hidden="true" />
+        <span className="mt-1.5 h-0.5 w-10 rounded-full bg-primary/80" aria-hidden="true" />
       </div>
 
       {testimonials.length === 0 ? (

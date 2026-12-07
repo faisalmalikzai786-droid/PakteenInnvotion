@@ -37,9 +37,8 @@ alwaysApply: true
 
 - Images in `docs/design-references/` are the primary visual authority for composition, color, proportion, and hierarchy.
 - Recreate approved reference compositions accurately. Do not redesign according to personal preference.
-- Permanent brand colors: deep navy, rich blue, luminous pale blue, white, and golden yellow.
-- Do **not** make muted gray, slate, or desaturated blue the dominant look.
-- Do **not** introduce purple, green, orange, or unrelated brand colors.
+- Official brand colors: Pakteen Blue `#0049FD`, Deep Navy `#151A21`, Cyan `#02C5FD`, Purple `#6228FB`, Orange `#FE6B01`, White, Mist `#F3F6FC`, Slate `#5A6272`, and Line `#D9DEE8`.
+- Keep White, Mist, Deep Navy, and Pakteen Blue dominant. Use Cyan as a small accent. Keep Orange and Purple to stars, the logo, and the thin brand bar.
 - Do not use design-reference screenshots as full-page backgrounds.
 - All text, navigation, buttons, and controls must be real accessible HTML.
 - Keep brand tokens centralized in `frontend/src/styles/globals.css`.

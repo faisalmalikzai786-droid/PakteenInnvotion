@@ -37,19 +37,19 @@ export default function ProjectCard({ project }) {
           className="project-card-overlay pointer-events-none absolute inset-0 flex flex-col justify-end p-2.5 opacity-0 transition-opacity duration-[220ms] ease-out group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none sm:p-3"
           aria-hidden="true"
         >
-          <p className="mb-0.5 text-[0.62rem] font-medium uppercase tracking-wide text-gold-light/95">
+          <p className="mb-0.5 text-[0.62rem] font-medium uppercase tracking-wide text-cyan">
             {category}
           </p>
           <div className="flex items-end justify-between gap-2">
             <p className="text-[0.72rem] font-semibold leading-snug text-white sm:text-[0.78rem]">
               {title}
             </p>
-            <span className="inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-gold-gradient text-navy">
+            <span className="inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-primary text-white">
               <ChevronRight className="h-2.5 w-2.5" strokeWidth={2.75} />
             </span>
           </div>
           {project.isPlaceholder ? (
-            <p className="mt-1 text-[0.58rem] font-medium text-gold/90">
+            <p className="mt-1 text-[0.58rem] font-medium text-white/80">
               {t('home.portfolio.placeholderLabel')}
             </p>
           ) : null}
