@@ -338,6 +338,7 @@ html[lang='ps'] {
     margin-block: -6px;
     padding-block: 6px;
     overflow: hidden;
+    direction: ltr;
     touch-action: pan-y;
     cursor: grab;
     outline: none;
@@ -356,14 +357,16 @@ html[lang='ps'] {
 
   .technology-marquee-track {
     display: flex;
+    direction: ltr;
     width: max-content;
     will-change: transform;
   }
 
   .technology-marquee-segment {
     display: flex;
-    flex-shrink: 0;
+    flex: 0 0 auto;
     align-items: center;
+    width: max-content;
     gap: 0.5rem;
     padding-inline-end: 0.5rem;
   }

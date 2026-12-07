@@ -1,11 +1,11 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import TechnologyLogo from './TechnologyLogo';
 import { useLocaleDirection } from '../../hooks/useLocaleDirection';
 
 /** Pixels per second during normal playback. One direction only. */
-const MARQUEE_SPEED = 45;
+const MARQUEE_SPEED = 35;
 const NUDGE_MS = 280;
 const SPEED_RAMP_MS = 600;
 const FLOAT_PERIOD = 4;
@@ -64,7 +64,7 @@ export default function TechnologyCarousel({ technologies }) {
     start: 0,
     active: false,
   });
-  const [repeats, setRepeats] = useState(2);
+  const [copies, setCopies] = useState(3);
   const [userPaused, setUserPaused] = useState(false);
 
   const setSpeedTarget = useCallback((target) => {
@@ -90,35 +90,56 @@ export default function TechnologyCarousel({ technologies }) {
   }, []);
 
   const measure = useCallback(() => {
-    const segment = segmentRef.current;
     const viewport = viewportRef.current;
-    if (!segment || !viewport || technologies.length === 0) return;
+    const track = trackRef.current;
+    if (!viewport || !track || technologies.length === 0) return;
 
-    const width = segment.getBoundingClientRect().width;
-    segmentWidthRef.current = width;
+    const segments = [...track.querySelectorAll('.technology-marquee-segment')];
+    if (segments.length < 2) return;
 
-    const logo = segment.querySelector('.technology-logo');
+    const viewportWidth = viewport.clientWidth;
+    const period = Math.abs(
+      segments[1].getBoundingClientRect().left - segments[0].getBoundingClientRect().left,
+    );
+    if (!(period > 1) || !(viewportWidth > 1)) return;
+
+    const needed = Math.max(3, Math.ceil(viewportWidth / period) + 2);
+    if (needed !== copies) {
+      setCopies(needed);
+      return;
+    }
+
+    const previous = segmentWidthRef.current;
+    if (previous > 1 && Math.abs(previous - period) > 0.5) {
+      const motion = motionRef.current;
+      const progress = wrap(motion.base + motion.nudge, previous) / previous;
+      motion.base = progress * period;
+      motion.nudge = 0;
+      motion.nudgeFrom = 0;
+      motion.nudgeTo = 0;
+      motion.nudging = false;
+    }
+    segmentWidthRef.current = period;
+
+    const logo = segments[0].querySelector('.technology-logo');
     if (logo) {
-      const styles = window.getComputedStyle(segment);
+      const styles = window.getComputedStyle(segments[0]);
       const gap = Number.parseFloat(styles.columnGap || styles.gap) || 0;
       itemStepRef.current = logo.getBoundingClientRect().width + gap;
     }
 
-    const oneSet = width / repeats;
-    if (oneSet > 8 && width < viewport.clientWidth + 1) {
-      const next = Math.ceil((viewport.clientWidth + 1) / oneSet);
-      if (next > repeats) setRepeats(next);
-    }
     floatersRef.current = [...viewport.querySelectorAll('.technology-logo-float')];
     paint();
-  }, [paint, repeats, technologies.length]);
+  }, [copies, paint, technologies.length]);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     measure();
     const viewport = viewportRef.current;
+    const track = trackRef.current;
     if (!viewport) return undefined;
     const observer = new ResizeObserver(measure);
     observer.observe(viewport);
+    if (track) observer.observe(track);
     return () => observer.disconnect();
   }, [measure]);
 
@@ -170,8 +191,14 @@ export default function TechnologyCarousel({ technologies }) {
         }
       }
 
+      const period = segmentWidthRef.current;
+      const viewportWidth = viewport.clientWidth;
+      const covered = period > 1
+        && viewportWidth > 1
+        && trackRef.current
+        && trackRef.current.scrollWidth + 1 >= period + viewportWidth;
       const rate = speed.current;
-      if (segmentWidthRef.current > 0 && rate > 0) {
+      if (covered && rate > 0) {
         motion.base += MARQUEE_SPEED * rate * delta;
         floatTimeRef.current += delta * rate;
       }
@@ -317,22 +344,26 @@ export default function TechnologyCarousel({ technologies }) {
     }
   };
 
-  const renderSegment = (hidden) => {
-    const logos = [];
-    for (let copy = 0; copy < repeats; copy += 1) {
-      technologies.forEach((technology, index) => {
-        logos.push(
+  const sequences = [];
+  for (let copy = 0; copy < copies; copy += 1) {
+    sequences.push(
+      <ul
+        key={copy}
+        ref={copy === 0 ? segmentRef : undefined}
+        className="technology-marquee-segment"
+        aria-hidden={copy === 0 ? undefined : true}
+      >
+        {technologies.map((technology, index) => (
           <TechnologyLogo
-            key={`${hidden ? 'copy' : 'live'}-${copy}-${technology.id}`}
+            key={`${technology.id}-${copy}`}
             technology={technology}
-            decorative={hidden || copy > 0}
+            decorative={copy > 0}
             floatIndex={index}
-          />,
-        );
-      });
-    }
-    return logos;
-  };
+          />
+        ))}
+      </ul>,
+    );
+  }
 
   return (
     <div className="relative flex w-full items-center gap-1 sm:gap-2">
@@ -348,6 +379,7 @@ export default function TechnologyCarousel({ technologies }) {
       <div
         ref={viewportRef}
         className="technology-marquee"
+        dir="ltr"
         tabIndex={0}
         aria-label={t('home.technologies.carouselLabel')}
         onKeyDown={onKeyDown}
@@ -358,13 +390,8 @@ export default function TechnologyCarousel({ technologies }) {
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
       >
-        <div ref={trackRef} className="technology-marquee-track">
-          <ul ref={segmentRef} className="technology-marquee-segment">
-            {renderSegment(false)}
-          </ul>
-          <ul className="technology-marquee-segment" aria-hidden="true">
-            {renderSegment(true)}
-          </ul>
+        <div ref={trackRef} className="technology-marquee-track" dir="ltr">
+          {sequences}
         </div>
       </div>
 
