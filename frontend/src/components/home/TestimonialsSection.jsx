@@ -22,6 +22,9 @@ export default function TestimonialsSection({ headingId }) {
         >
           {t('home.testimonials.heading')}
         </h3>
+        <p className="mt-1 max-w-sm text-xs leading-relaxed text-body-text sm:text-sm">
+          {t('home.testimonials.description')}
+        </p>
         <span className="mt-1.5 h-0.5 w-10 rounded-full bg-primary/80" aria-hidden="true" />
       </div>
 

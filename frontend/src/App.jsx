@@ -2,6 +2,13 @@ import { Navigate, Route, Routes, useParams } from 'react-router-dom';
 import PublicLayout from './layouts/PublicLayout';
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
+import ServicesPage from './pages/ServicesPage';
+import ServiceDetailPage from './pages/ServiceDetailPage';
+import PortfolioPage from './pages/PortfolioPage';
+import ProjectDetailPage from './pages/ProjectDetailPage';
+import ArticlesPage from './pages/ArticlesPage';
+import ArticleDetailPage from './pages/ArticleDetailPage';
+import ContactPage from './pages/ContactPage';
 import NotFoundPage from './pages/NotFoundPage';
 import DevPlaceholderPage from './components/common/DevPlaceholderPage';
 import { DEFAULT_LOCALE, isSupportedLocale } from './config/siteConfig';
@@ -35,13 +42,13 @@ export default function App() {
       >
         <Route index element={<HomePage />} />
         <Route path="about" element={<AboutPage />} />
-        <Route path="services" element={<DevPlaceholderPage pageKey="services" />} />
-        <Route path="services/:slug" element={<DevPlaceholderPage pageKey="services" />} />
-        <Route path="projects" element={<DevPlaceholderPage pageKey="projects" />} />
-        <Route path="projects/:slug" element={<DevPlaceholderPage pageKey="projects" />} />
-        <Route path="articles" element={<DevPlaceholderPage pageKey="articles" />} />
-        <Route path="articles/:slug" element={<DevPlaceholderPage pageKey="articles" />} />
-        <Route path="contact" element={<DevPlaceholderPage pageKey="contact" />} />
+        <Route path="services" element={<ServicesPage />} />
+        <Route path="services/:slug" element={<ServiceDetailPage />} />
+        <Route path="projects" element={<PortfolioPage />} />
+        <Route path="projects/:slug" element={<ProjectDetailPage />} />
+        <Route path="articles" element={<ArticlesPage />} />
+        <Route path="articles/:slug" element={<ArticleDetailPage />} />
+        <Route path="contact" element={<ContactPage />} />
         <Route path="request-service" element={<DevPlaceholderPage pageKey="requestService" />} />
         <Route path="privacy" element={<DevPlaceholderPage pageKey="privacy" />} />
         <Route path="*" element={<NotFoundPage />} />

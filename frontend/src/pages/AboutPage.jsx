@@ -2,10 +2,12 @@ import { useTranslation } from 'react-i18next';
 import PageHero from '../components/about/PageHero';
 import CompanyIntroduction from '../components/about/CompanyIntroduction';
 import AboutStatistics from '../components/about/AboutStatistics';
-import MissionVisionValues from '../components/about/MissionVisionValues';
+import MissionVision from '../components/about/MissionVision';
+import CoreValues from '../components/about/CoreValues';
+import CompanyTimeline from '../components/about/CompanyTimeline';
 import LeadershipSection from '../components/about/LeadershipSection';
-import WhyChooseUs from '../components/about/WhyChooseUs';
 import ServiceRequestCTA from '../components/about/ServiceRequestCTA';
+import { ABOUT_PAGE } from '../data/aboutPage';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 export default function AboutPage() {
@@ -20,9 +22,10 @@ export default function AboutPage() {
       <PageHero />
       <CompanyIntroduction />
       <AboutStatistics />
-      <MissionVisionValues />
+      <MissionVision />
+      <CoreValues />
+      <CompanyTimeline milestones={ABOUT_PAGE.milestones} />
       <LeadershipSection />
-      <WhyChooseUs />
       <ServiceRequestCTA />
     </article>
   );

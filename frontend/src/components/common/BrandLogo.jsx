@@ -3,7 +3,7 @@ import { BRAND } from '../../config/siteConfig';
 
 const VARIANT_CLASS = {
   header:
-    'h-14 w-auto max-w-[9.5rem] object-contain object-center sm:h-16 sm:max-w-[10.75rem] lg:h-[4.5rem] lg:max-w-[12rem]',
+    'h-11 w-auto object-contain object-center sm:h-12 lg:h-16',
   mobile:
     'h-12 w-auto max-w-[8.5rem] object-contain object-center',
   footer:

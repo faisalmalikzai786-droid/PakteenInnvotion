@@ -34,7 +34,7 @@ export default function Header({ variant = 'overlay' }) {
         <div className="flex items-center gap-2 lg:gap-3" dir="ltr">
           <Link
             to={buildLocalizedPath(locale)}
-            className="logo-panel relative z-10 inline-flex shrink-0 items-center justify-center px-3 py-2 sm:px-3.5 sm:py-2.5 lg:px-4 lg:py-3"
+            className="logo-panel relative z-10 inline-flex h-14 shrink-0 items-center justify-center px-2.5 sm:h-16 lg:h-[4.75rem] lg:px-3"
             aria-label={t('common.logoAlt')}
           >
             <BrandLogo variant="header" />

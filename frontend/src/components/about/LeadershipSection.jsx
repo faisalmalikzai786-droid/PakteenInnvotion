@@ -4,6 +4,7 @@ import SectionHeading from '../common/SectionHeading';
 import ContentNotice from './ContentNotice';
 import TeamMemberCard from './TeamMemberCard';
 import { ABOUT_PAGE } from '../../data/aboutPage';
+import Reveal from './Reveal';
 
 export default function LeadershipSection() {
   const { t } = useTranslation();
@@ -11,8 +12,9 @@ export default function LeadershipSection() {
   const members = ABOUT_PAGE.leadership;
 
   return (
-    <section className="bg-surface py-10 sm:py-12 lg:py-14" aria-labelledby={headingId}>
+    <section className="about-band bg-surface" aria-labelledby={headingId}>
       <div className="container-hero">
+        <Reveal>
         <SectionHeading id={headingId}>{t('aboutPage.leadershipHeading')}</SectionHeading>
         <ContentNotice messageKey="aboutPage.leadershipNotice" />
         {members.length > 0 ? (
@@ -26,6 +28,7 @@ export default function LeadershipSection() {
         ) : (
           <p className="text-sm text-body-text">{t('aboutPage.leadershipNotice')}</p>
         )}
+        </Reveal>
       </div>
     </section>
   );

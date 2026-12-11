@@ -51,6 +51,14 @@
   --focus-ring: 0 0 0 3px rgba(0, 73, 253, 0.4);
 }
 
+/* Homepage About image frame, Light Mode only. */
+[data-theme='light'] #about {
+  --theme-building-blue-start: #dce8f5;
+  --theme-building-blue-end: #dce8f5;
+  --theme-building-accent-start: #0049fd;
+  --theme-building-accent-end: #153b85;
+}
+
 [data-theme='dark'] {
   color-scheme: dark;
 

@@ -8,6 +8,7 @@ export default function ServiceRequestCTA() {
   const { t } = useTranslation();
   const { locale } = useParams();
   const headingId = useId();
+  const contactHref = `${buildLocalizedPath(locale)}#contact-testimonials`;
 
   return (
     <section className="relative overflow-hidden bg-navy" aria-labelledby={headingId}>
@@ -17,18 +18,26 @@ export default function ServiceRequestCTA() {
       />
       <div className="container-hero relative px-4 py-12 text-center sm:py-14">
         <h2 id={headingId} className="text-[clamp(1.5rem,1.2vw+1.1rem,2.15rem)] font-bold text-white">
-          {t('home.contact.heading')}
+          {t('aboutPage.ctaHeadline')}
         </h2>
         <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-[#D9DEE8] sm:text-base">
-          {t('home.contact.description')}
+          {t('aboutPage.ctaBody')}
         </p>
-        <Link
-          to={`${buildLocalizedPath(locale)}#contact-testimonials`}
-          className="btn-gold mt-6 min-h-11"
-        >
-          <Send className="h-4 w-4" aria-hidden="true" />
-          <span>{t('nav.requestServices')}</span>
-        </Link>
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
+          <Link to={contactHref} className="btn-gold min-h-11">
+            <Send className="h-4 w-4" aria-hidden="true" />
+            <span>{t('nav.requestServices')}</span>
+          </Link>
+          <Link
+            to={contactHref}
+            className="inline-flex min-h-11 items-center text-sm font-semibold text-white underline-offset-4 hover:text-cyan hover:underline focus-visible:shadow-[var(--focus-ring)]"
+          >
+            {t('nav.contact')}
+          </Link>
+        </div>
+        <p className="mx-auto mt-4 max-w-xl text-xs leading-relaxed text-[#D9DEE8]/80">
+          {t('aboutPage.proposedNotice')}
+        </p>
       </div>
     </section>
   );

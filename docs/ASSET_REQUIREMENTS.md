@@ -23,15 +23,29 @@ Status key:
 | Asset | Needed for | Status |
 |---|---|---|
 | Company building exterior photograph | About section | Missing |
+| Approved mission, vision, and core values | About page | Missing — labeled development placeholders only |
+| Approved service descriptions, features, solutions, and FAQs | Services pages | Missing — names only; other sections stay hidden or marked as proposed |
+| Service illustrations | Service detail heroes | Missing |
+| Verified company milestones | About page timeline | Missing — timeline stays hidden until verified entries exist |
+| Approved leadership biography | About page | Missing |
 | Original service icons (7) | Services cards | Interim: Lucide line icons in `ServiceIcon.jsx`. Replace if client supplies custom SVG set matching the reference. |
 | Technology logos with usage rights | Technologies strip | Local SVGs in `frontend/public/assets/technologies/` based on Simple Icons (CC0) + brand-colored variants for navy strip. Confirm trademark/usage rights before production publication. |
 | Portfolio / project images | Portfolio section + pages | Missing — using labeled SVG placeholders in `frontend/public/assets/projects/*.svg`. Replace with approved WebP photographs; update paths in `frontend/src/data/projects.js`. |
 | Approved project titles / categories / descriptions | Portfolio section + pages | Missing — provisional locale strings only; mark `status: 'published'` and `isPlaceholder: false` after approval |
+| Approved case-study facts | Project detail pages | Missing — client, dates, challenge, solution, features, technologies, results, and service links stay empty |
 | Project image usage permissions | Portfolio publication | Missing |
+| Approved articles, excerpts, and body copy | Articles listing and detail pages | Missing — five development samples in `frontend/src/data/articles.js` are excluded from production |
+| Article cover photographs | Article cards and detail pages | Missing — labeled SVG at `frontend/public/assets/articles/article-cover-placeholder.svg` |
+| Verified authors, roles, biographies, and portraits | Article bylines | Missing — author block stays hidden |
+| Verified publication and update dates | Article metadata and structured data | Missing — dates and BlogPosting data stay hidden |
 | Customer-support headset illustration | Contact section | Missing — using `frontend/public/assets/images/customer-support-placeholder.svg` |
 | Approved client testimonials + ratings | Testimonials carousel | Missing — DEV fixtures only; production excludes placeholders |
 | Official footer logo (transparent preferred) | Footer | Interim: dark JPEG via `BrandLogo variant="footer"`; transparent PNG/SVG still preferred |
-| Verified phone / email / address | Footer contact column | Missing — centralized in `CONTACT` as null / unverified |
+| Verified phone / email / address | Footer and Contact page | Missing — centralized in `CONTACT`; public page hides them until `contactVerified` is true |
+| Official WhatsApp number | Contact page | Missing — link stays hidden |
+| Verified office coordinates, map embed, and directions URL | Contact page | Missing — map section stays hidden; no API key is stored |
+| Verified business hours and timezone | Contact page | Missing — hours section stays hidden |
+| Official social profile URLs | Footer and Contact page | Missing — Contact page shows links only when a URL is set |
 | Official LinkedIn / YouTube / Telegram / Instagram URLs | Footer social | Missing — icons render as non-interactive until URLs set in `SOCIAL_LINKS` |
 | Contact / support illustration | Contact section | Missing |
 | Social profile URLs | Footer | Missing |

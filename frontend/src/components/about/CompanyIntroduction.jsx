@@ -6,6 +6,7 @@ import CompanyBuildingFrame from '../common/CompanyBuildingFrame';
 import { ABOUT_PAGE } from '../../data/aboutPage';
 import { COMPANY_OVERVIEW } from '../../data/companyOverview';
 import { useLocaleDirection } from '../../hooks/useLocaleDirection';
+import Reveal from './Reveal';
 
 export default function CompanyIntroduction() {
   const { t } = useTranslation();
@@ -15,13 +16,14 @@ export default function CompanyIntroduction() {
   const buildingPhotoSrc = COMPANY_OVERVIEW.image.approvedSrc || undefined;
 
   return (
-    <section className="relative overflow-hidden bg-surface py-10 sm:py-12 lg:py-14" aria-labelledby={headingId}>
+    <section className="about-band relative overflow-hidden bg-surface" aria-labelledby={headingId}>
       <div
         className="pointer-events-none absolute inset-0"
         style={{ backgroundImage: 'var(--theme-section-gradient)' }}
         aria-hidden="true"
       />
       <div className="container-hero relative">
+        <Reveal>
         <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-10" dir="ltr">
           <div className="order-2 text-start lg:order-1" dir={dir}>
             <SectionLabel className="!px-3.5 !py-1 !text-[0.7rem] sm:!text-xs">
@@ -42,6 +44,7 @@ export default function CompanyIntroduction() {
             />
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   );

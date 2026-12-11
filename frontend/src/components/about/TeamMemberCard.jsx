@@ -5,13 +5,15 @@ export default function TeamMemberCard({ member }) {
   const links = (member.links ?? []).filter((link) => link?.url);
 
   return (
-    <article className="about-card flex h-full max-w-xl gap-4">
+    <article className="about-card flex h-full max-w-xl flex-col gap-4 sm:flex-row sm:items-start">
       <img
         src={member.photo}
         alt={t(member.photoAltKey)}
-        className="h-20 w-20 shrink-0 rounded-full border border-theme-border object-cover"
-        width="80"
-        height="80"
+        className="h-24 w-24 shrink-0 rounded-full border border-theme-border object-cover"
+        width="96"
+        height="96"
+        loading="lazy"
+        decoding="async"
       />
       <div className="min-w-0 text-start">
         <h3 className="text-base font-bold text-heading">{t(member.nameKey)}</h3>

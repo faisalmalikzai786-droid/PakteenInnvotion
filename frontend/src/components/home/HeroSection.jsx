@@ -1,48 +1,13 @@
 import { useCallback, useEffect, useId, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, User } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import Header from '../layout/Header';
 import heroSlides from '../../data/heroSlides';
 import { buildLocalizedPath } from '../../config/siteConfig';
+import { HOMEPAGE_MEDIA } from '../../config/homepageMedia';
+import { getServiceInquiryHref } from '../../data/services';
 import { useLocaleDirection } from '../../hooks/useLocaleDirection';
-
-function LeadershipCaption({ name, title, iconAlt }) {
-  return (
-    <div
-      className="absolute bottom-3 left-3 z-20 flex max-w-[90%] items-center gap-2.5 rounded-2xl px-3 py-2 shadow-leadership sm:bottom-5 sm:left-5 sm:px-3.5 sm:py-2.5"
-      style={{ backgroundImage: 'var(--gradient-leadership)' }}
-      dir="ltr"
-    >
-      <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/10">
-        <User className="h-4 w-4 text-cyan" aria-hidden="true" />
-        <span className="sr-only">{iconAlt}</span>
-      </span>
-      <div className="min-w-0 text-start">
-        <p className="truncate text-xs font-semibold text-white sm:text-sm">{name}</p>
-        <p className="truncate text-[0.7rem] font-medium text-cyan sm:text-xs">{title}</p>
-      </div>
-    </div>
-  );
-}
-
-function HeroSlogan({ line1, line2, line3, dir }) {
-  const positionClass =
-    dir === 'rtl'
-      ? 'left-[38%] xl:left-[40%]'
-      : 'right-[38%] xl:right-[40%]';
-
-  return (
-    <p
-      className={`hero-slogan pointer-events-none absolute top-[18%] z-[5] hidden select-none text-[1.55rem] leading-none lg:block xl:top-[16%] xl:text-[1.85rem] ${positionClass}`}
-      aria-hidden="true"
-    >
-      <span className="block">{line1}</span>
-      <span className="block ps-3">{line2}</span>
-      <span className="block ps-8">{line3}</span>
-    </p>
-  );
-}
 
 function HeroBackground({ src }) {
   return (
@@ -66,76 +31,53 @@ function HeroBackground({ src }) {
   );
 }
 
-function HeroSlide({ slide, active, locale, dir }) {
+function HeroSlide({ slide, active, locale }) {
   const { t } = useTranslation();
   const content = slide.contentKey;
 
   return (
     <div
-      className={`absolute inset-0 transition-opacity duration-slow ${
-        active ? 'pointer-events-auto opacity-100' : 'pointer-events-none opacity-0'
+      className={`transition-opacity duration-slow ${
+        active ? 'relative opacity-100' : 'pointer-events-none absolute inset-0 opacity-0'
       }`}
       aria-hidden={!active}
     >
       <HeroBackground src={slide.backgroundSrc} />
 
-      <div className="relative container-hero grid h-full items-end gap-2 pb-10 pt-24 sm:pb-12 sm:pt-28 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:gap-4 lg:pb-14 lg:pt-20 xl:pb-16">
-        {/* Text — inline-start / right in RTL */}
-        <div className="order-2 z-10 flex flex-col items-start pb-2 text-start lg:order-1 lg:pb-6 lg:ps-2 xl:ps-6">
-          <h1 className="max-w-[22rem] text-hero-title font-bold text-heading sm:max-w-md xl:max-w-lg">
-            <span className="block">{t(`${content}.headlineLine1`)}</span>
-            <span className="mt-1 block">
-              <span>{t(`${content}.headlineLine2Before`)}</span>
-              <span className="hero-highlight">{t(`${content}.headlineLine2Highlight`)}</span>
-            </span>
+      <div className="relative container-hero grid items-start gap-8 pb-8 pt-24 sm:pb-10 sm:pt-28 md:grid-cols-[minmax(0,0.45fr)_minmax(0,0.55fr)] md:items-stretch md:gap-12 md:pt-32 lg:gap-16 lg:pb-12 lg:pt-36">
+        <div className="z-10 flex flex-col items-start text-start">
+          <h1 className="hero-headline font-bold text-heading">
+            {t(`${content}.headlineLine1`)}
           </h1>
-
-          <div className="mt-4 max-w-md space-y-1.5 text-hero-body font-medium text-body-text sm:mt-5">
-            <p>{t(`${content}.descriptionLine1`)}</p>
-            <p>{t(`${content}.descriptionLine2`)}</p>
+          <p className="mt-4 max-w-xl text-[clamp(1.15rem,0.5vw+1rem,1.5rem)] font-semibold leading-snug text-heading">
+            {t(`${content}.headlineLine2Highlight`)}
+          </p>
+          <p className="mt-5 max-w-md text-hero-body font-medium text-body-text">
+            {t(`${content}.descriptionLine1`)}
+          </p>
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <Link to={getServiceInquiryHref(locale, 'general')} className="btn-hero-cta" dir="ltr">
+              <span>{t(`${content}.ctaLabel`)}</span>
+              <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-white/15 text-white">
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </span>
+            </Link>
+            <Link to={buildLocalizedPath(locale, 'projects')} className="btn-hero-secondary">
+              {t(`${content}.secondaryCta`)}
+            </Link>
           </div>
-
-          <Link
-            to={buildLocalizedPath(locale, slide.ctaPath)}
-            className="btn-hero-cta mt-6 sm:mt-7"
-            dir="ltr"
-          >
-            <span>{t(`${content}.ctaLabel`)}</span>
-            <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-white">
-              {/* IMAGE 02 places the circular chevron on the physical right */}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </span>
-          </Link>
         </div>
 
-        {/* Portrait — inline-end / left in RTL, anchored to bottom */}
-        <div className="order-1 relative h-full min-h-[280px] w-full lg:order-2 lg:min-h-0">
-          {slide.showSlogan ? (
-            <HeroSlogan
-              line1={t('hero.sloganLine1')}
-              line2={t('hero.sloganLine2')}
-              line3={t('hero.sloganLine3')}
-              dir={dir}
-            />
-          ) : null}
-
-          <div className="absolute inset-x-0 bottom-0 top-6 mx-auto w-full max-w-[320px] sm:top-4 sm:max-w-[360px] lg:start-0 lg:end-auto lg:mx-0 lg:max-w-[420px] xl:max-w-[460px]">
-            <img
-              src={slide.portraitSrc}
-              alt={t('hero.portraitAlt')}
-              className="portrait-mask h-full w-full object-contain object-bottom drop-shadow-[0_18px_40px_rgba(7,30,69,0.28)]"
-              width="460"
-              height="560"
-            />
-
-            {slide.showLeadership ? (
-              <LeadershipCaption
-                name={t(`${content}.leadershipName`)}
-                title={t(`${content}.leadershipTitle`)}
-                iconAlt={t('hero.leadershipIconAlt')}
-              />
-            ) : null}
-          </div>
+        <div className="hero-executive-frame relative w-full min-w-0">
+          <img
+            src={HOMEPAGE_MEDIA.heroExecutive}
+            alt={t('home.media.executiveAlt')}
+            width="1024"
+            height="575"
+            fetchPriority="high"
+            decoding="async"
+            className="hero-executive-image"
+          />
         </div>
       </div>
     </div>
@@ -199,14 +141,13 @@ export default function HeroSection({ slides = heroSlides, autoplay = false }) {
       <div className="relative mx-auto w-[min(96%,1600px)] overflow-hidden rounded-b-[2rem] sm:rounded-b-[2.75rem] lg:rounded-b-[3.25rem]">
         <Header variant="overlay" />
 
-        <div className="relative min-h-[560px] sm:min-h-[580px] lg:min-h-[500px] lg:aspect-[2.7/1] xl:min-h-[540px]">
+        <div className="relative">
           {slides.map((slide, index) => (
             <HeroSlide
               key={slide.id}
               slide={slide}
               active={index === activeIndex}
               locale={locale}
-              dir={dir}
             />
           ))}
         </div>

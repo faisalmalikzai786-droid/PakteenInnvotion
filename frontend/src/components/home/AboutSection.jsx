@@ -1,19 +1,24 @@
 import { useId } from 'react';
+import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import SectionLabel from '../common/SectionLabel';
 import SectionHeading from '../common/SectionHeading';
 import CompanyStatistics from '../common/CompanyStatistics';
 import CompanyBuildingFrame from '../common/CompanyBuildingFrame';
 import { COMPANY_OVERVIEW } from '../../data/companyOverview';
+import { buildLocalizedPath } from '../../config/siteConfig';
+import { HOMEPAGE_MEDIA } from '../../config/homepageMedia';
 import { useLocaleDirection } from '../../hooks/useLocaleDirection';
 
 export default function AboutSection() {
   const { t } = useTranslation();
+  const { locale } = useParams();
   const dir = useLocaleDirection();
   const headingId = useId();
   const { image, statistics } = COMPANY_OVERVIEW;
-  /* Approved photograph only — do not pass rectangular placeholder artwork into the organic frame */
-  const buildingPhotoSrc = image.approvedSrc || undefined;
+  const usingPreview = HOMEPAGE_MEDIA.preview && Boolean(HOMEPAGE_MEDIA.aboutCompany);
+  /* Approved photograph only — the preview office is illustrative and is not the company office */
+  const buildingPhotoSrc = usingPreview ? HOMEPAGE_MEDIA.aboutCompany : image.approvedSrc || undefined;
 
   return (
     <section
@@ -60,9 +65,18 @@ export default function AboutSection() {
               {t('home.about.title')}
             </SectionHeading>
 
-            <p className="mt-2.5 max-w-xl text-[0.88rem] leading-[1.7] text-body-text sm:mt-3 sm:text-[0.95rem]">
+            <p className="mt-2 max-w-xl text-base font-semibold leading-snug text-heading">
+              {t('home.about.support')}
+            </p>
+            <p className="mt-2.5 max-w-xl text-[0.95rem] leading-[1.7] text-body-text">
+              {t('home.about.intro')}
+            </p>
+            <p className="mt-2.5 max-w-xl text-[0.88rem] leading-[1.7] text-body-text sm:text-[0.95rem]">
               {t('home.about.description')}
             </p>
+            <Link to={buildLocalizedPath(locale, 'about')} className="btn-gold mt-5">
+              {t('home.about.cta')}
+            </Link>
 
             <CompanyStatistics statistics={statistics} />
           </div>
@@ -70,9 +84,14 @@ export default function AboutSection() {
           <div className="order-1 w-full max-w-xl lg:order-2 lg:max-w-none">
             <CompanyBuildingFrame
               src={buildingPhotoSrc}
-              alt={t('home.about.imageAlt')}
+              alt={usingPreview ? t('home.about.previewAlt') : t('home.about.imageAlt')}
               placeholderLabel={t('home.about.imagePlaceholder')}
             />
+            {usingPreview ? (
+              <p className="mt-2 text-center text-xs leading-relaxed text-body-text">
+                {t('home.about.previewCaption')}
+              </p>
+            ) : null}
           </div>
         </div>
       </div>

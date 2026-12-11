@@ -87,9 +87,49 @@ export const ASSETS = {
 export const CONTACT = {
   phone: null,
   email: null,
+  phones: [],
+  emails: [],
+  whatsapp: null,
   addressKey: 'footer.addressPlaceholder',
   contactVerified: false,
+  hours: [],
+  timezone: null,
+  mapUrl: null,
+  directionsUrl: null,
+  officeImage: null,
 };
+
+function httpsUrl(value) {
+  return typeof value === 'string' && value.startsWith('https://') ? value : null;
+}
+
+/** Values safe to show as official contact details. Unverified fields stay empty. */
+export function getPublicContact() {
+  const verified = CONTACT.contactVerified === true;
+  const phones = verified
+    ? [...(CONTACT.phones || []), CONTACT.phone].filter(Boolean)
+    : [];
+  const emails = verified
+    ? [...(CONTACT.emails || []), CONTACT.email].filter(Boolean)
+    : [];
+
+  return {
+    companyName: COMPANY.legalName,
+    phones: [...new Set(phones)],
+    emails: [...new Set(emails)],
+    whatsapp: verified ? CONTACT.whatsapp || null : null,
+    addressKey: verified ? CONTACT.addressKey || null : null,
+    hours: verified && Array.isArray(CONTACT.hours) ? CONTACT.hours : [],
+    timezone: verified ? CONTACT.timezone || null : null,
+    mapUrl: verified ? httpsUrl(CONTACT.mapUrl) : null,
+    directionsUrl: verified ? httpsUrl(CONTACT.directionsUrl) : null,
+    officeImage: verified ? CONTACT.officeImage || null : null,
+    socials: SOCIAL_LINKS.filter((item) => httpsUrl(item.url)).map((item) => ({
+      id: item.id,
+      url: item.url,
+    })),
+  };
+}
 
 /**
  * Social profile URLs — omit interactive links until verified.

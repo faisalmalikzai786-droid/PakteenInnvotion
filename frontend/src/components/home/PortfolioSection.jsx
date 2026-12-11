@@ -7,6 +7,7 @@ import SectionHeading from '../common/SectionHeading';
 import ProjectCard from '../common/ProjectCard';
 import PortfolioDecor from './PortfolioDecor';
 import { getHomepageProjects } from '../../data/projects';
+import { getHomepageProjectImage } from '../../config/homepageMedia';
 import { buildLocalizedPath } from '../../config/siteConfig';
 import { useLocaleDirection } from '../../hooks/useLocaleDirection';
 
@@ -42,34 +43,21 @@ export default function PortfolioSection() {
 
             <SectionHeading
               id={headingId}
-              className="mt-2.5 text-balance text-[clamp(1.15rem,1vw+0.85rem,1.65rem)] sm:mt-3"
+              className="mt-2.5 text-balance text-[clamp(1.7rem,2vw+1rem,2.6rem)] sm:mt-3"
             >
               {t('home.portfolio.heading')}
             </SectionHeading>
+            <p className="mt-3 text-sm leading-relaxed text-body-text sm:text-base">
+              {t('home.portfolio.description')}
+            </p>
+            <Link
+              to={viewAllHref}
+              className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:text-cyan dark:text-cyan"
+            >
+              <span>{t('home.portfolio.viewAll')}</span>
+              <ArrowIcon className="h-3.5 w-3.5" strokeWidth={2.25} aria-hidden="true" />
+            </Link>
           </div>
-
-          {/*
-            Anchored to the content edge so the heading stays centered.
-            Logical `end` places the link on the left in RTL (Dari reference)
-            and on the right in LTR English.
-          */}
-          <Link
-            to={viewAllHref}
-            className="absolute end-0 top-[2.55rem] hidden items-center gap-1 text-[0.72rem] font-semibold text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:text-cyan dark:text-cyan sm:top-[2.8rem] md:inline-flex lg:text-[0.78rem]"
-          >
-            <span>{t('home.portfolio.viewAll')}</span>
-            <ArrowIcon className="h-3.5 w-3.5" strokeWidth={2.25} aria-hidden="true" />
-          </Link>
-        </div>
-
-        <div className="mt-2 flex justify-center md:hidden">
-          <Link
-            to={viewAllHref}
-            className="inline-flex items-center gap-1 text-[0.72rem] font-semibold text-primary underline decoration-primary/30 underline-offset-4 dark:text-cyan"
-          >
-            <span>{t('home.portfolio.viewAll')}</span>
-            <ArrowIcon className="h-3.5 w-3.5" strokeWidth={2.25} aria-hidden="true" />
-          </Link>
         </div>
 
         {projects.length === 0 ? (
@@ -78,7 +66,7 @@ export default function PortfolioSection() {
           <ul className="portfolio-grid mt-5 list-none p-0 sm:mt-6" dir="ltr">
             {projects.map((project) => (
               <li key={project.id} className="min-w-0">
-                <ProjectCard project={project} />
+                <ProjectCard project={project} imageSrc={getHomepageProjectImage(project)} />
               </li>
             ))}
           </ul>

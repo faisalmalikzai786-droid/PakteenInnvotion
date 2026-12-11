@@ -7,7 +7,7 @@ import { buildLocalizedPath } from '../../config/siteConfig';
  * Image-focused portfolio preview card.
  * Overlay appears on hover/focus without changing card height.
  */
-export default function ProjectCard({ project }) {
+export default function ProjectCard({ project, imageSrc }) {
   const { t } = useTranslation();
   const { locale } = useParams();
   const title = t(project.titleKey);
@@ -23,15 +23,20 @@ export default function ProjectCard({ project }) {
     >
       <div className="project-card-image relative w-full overflow-hidden rounded-[10px]">
         <img
-          src={project.image}
+          src={imageSrc || project.image}
           alt={alt}
           width={660}
           height={400}
           loading="lazy"
           decoding="async"
-          className="h-full w-full object-cover transition-transform duration-[220ms] ease-out motion-safe:group-hover:scale-[1.04] motion-safe:group-focus-visible:scale-[1.04]"
+          className="h-full w-full object-cover transition-transform duration-[400ms] ease-out motion-safe:group-hover:scale-[1.04] motion-safe:group-focus-visible:scale-[1.04]"
           draggable={false}
         />
+        {project.isPlaceholder ? (
+          <span className="absolute start-2 top-2 z-[1] max-w-[90%] rounded-full bg-[#151A21]/80 px-2 py-0.5 text-[0.58rem] font-medium leading-snug text-white">
+            {t('home.portfolio.placeholderLabel')}
+          </span>
+        ) : null}
 
         <div
           className="project-card-overlay pointer-events-none absolute inset-0 flex flex-col justify-end p-2.5 opacity-0 transition-opacity duration-[220ms] ease-out group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none sm:p-3"

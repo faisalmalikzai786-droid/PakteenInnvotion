@@ -66,6 +66,8 @@ export default function Footer() {
               <p className="mt-2 max-w-xs text-[0.72rem] leading-relaxed text-sky-blue/90 sm:text-[0.78rem]">
                 {t('footer.companySlogan')}
               </p>
+              <p className="mt-2 max-w-xs text-[0.78rem] font-semibold text-white">{t('footer.brandLine')}</p>
+              <p className="mt-1 max-w-xs text-[0.72rem] leading-relaxed text-sky-blue/90">{t('footer.brandSupport')}</p>
               {COMPANY.displayNamePlaceholder ? (
                 <p className="mt-1 text-[0.58rem] text-sky-blue/60">{t('common.devContentNotice')}</p>
               ) : null}

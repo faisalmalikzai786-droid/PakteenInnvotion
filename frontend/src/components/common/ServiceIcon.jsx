@@ -5,11 +5,14 @@
 import {
   Code2,
   Headphones,
+  Layout,
   Mail,
   Monitor,
   Palette,
+  Search,
   Server,
   Smartphone,
+  Wrench,
 } from 'lucide-react';
 
 const ICON_MAP = {
@@ -20,6 +23,9 @@ const ICON_MAP = {
   email: Mail,
   branding: Palette,
   support: Headphones,
+  layout: Layout,
+  search: Search,
+  wrench: Wrench,
 };
 
 export default function ServiceIcon({ name, className = '' }) {
