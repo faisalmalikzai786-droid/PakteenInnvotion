@@ -15,7 +15,7 @@ export default function TechnologiesSection() {
   return (
     <section
       id="technologies"
-      className="technologies-section relative bg-background pb-5 pt-1 sm:pb-6 sm:pt-2"
+      className="technologies-section relative bg-transparent pb-5 pt-1 sm:pb-6 sm:pt-2"
       aria-labelledby={headingId}
     >
       <div className="px-3 sm:px-4 lg:px-5">

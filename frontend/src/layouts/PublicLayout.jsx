@@ -30,7 +30,7 @@ export default function PublicLayout() {
   }, [location.pathname, location.hash]);
 
   return (
-    <div className="flex min-h-screen flex-col bg-background">
+    <div className={`flex min-h-screen flex-col ${isHome ? 'homepage-shell' : 'bg-background'}`}>
       <a href="#main-content" className="skip-link">
         {t('common.skipToContent')}
       </a>

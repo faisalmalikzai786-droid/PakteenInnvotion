@@ -10,6 +10,7 @@ import ArticlesPage from './pages/ArticlesPage';
 import ArticleDetailPage from './pages/ArticleDetailPage';
 import ContactPage from './pages/ContactPage';
 import NotFoundPage from './pages/NotFoundPage';
+import ServiceRequestPage from './pages/ServiceRequestPage';
 import DevPlaceholderPage from './components/common/DevPlaceholderPage';
 import { DEFAULT_LOCALE, isSupportedLocale } from './config/siteConfig';
 import { resolveInitialLocale } from './utils/locale';
@@ -49,7 +50,7 @@ export default function App() {
         <Route path="articles" element={<ArticlesPage />} />
         <Route path="articles/:slug" element={<ArticleDetailPage />} />
         <Route path="contact" element={<ContactPage />} />
-        <Route path="request-service" element={<DevPlaceholderPage pageKey="requestService" />} />
+        <Route path="request-service" element={<ServiceRequestPage />} />
         <Route path="privacy" element={<DevPlaceholderPage pageKey="privacy" />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>

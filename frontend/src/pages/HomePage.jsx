@@ -12,15 +12,18 @@ import HomepageCTA from '../components/home/HomepageCTA';
 export default function HomePage() {
   return (
     <>
-      <HeroSection />
-      <AboutSection />
-      <ServicesSection />
-      <TechnologyCursorShowcase />
-      <TechnologiesSection />
-      <WhatWeBuildSection />
-      <PortfolioSection />
-      <WhyChooseUsSection />
-      <ContactTestimonialsSection />
+      <div className="homepage-canvas">
+        <div className="homepage-ambient" aria-hidden="true" />
+        <HeroSection />
+        <AboutSection />
+        <ServicesSection />
+        <TechnologyCursorShowcase />
+        <TechnologiesSection />
+        <WhatWeBuildSection />
+        <PortfolioSection />
+        <WhyChooseUsSection />
+        <ContactTestimonialsSection />
+      </div>
       <HomepageCTA />
     </>
   );

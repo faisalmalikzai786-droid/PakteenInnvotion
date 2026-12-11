@@ -17,8 +17,7 @@ export default function ContactTestimonialsSection() {
   return (
     <section
       id="contact-testimonials"
-      className="contact-testimonials-section relative overflow-hidden bg-background pb-2 pt-4 sm:pb-3 sm:pt-5 lg:pt-6"
-      style={{ backgroundImage: 'var(--theme-section-gradient-soft)' }}
+      className="contact-testimonials-section relative overflow-hidden bg-transparent pb-2 pt-4 sm:pb-3 sm:pt-5 lg:pt-6"
       aria-labelledby={`${contactHeadingId} ${testimonialsHeadingId}`}
     >
       <ContactTestimonialsDecor />

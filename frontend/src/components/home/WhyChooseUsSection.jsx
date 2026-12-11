@@ -18,7 +18,7 @@ export default function WhyChooseUsSection() {
   const headingId = useId();
 
   return (
-    <section className="bg-surface py-14 sm:py-16 lg:py-24" aria-labelledby={headingId}>
+    <section className="bg-transparent py-14 sm:py-16 lg:py-24" aria-labelledby={headingId}>
       <div className="container-hero">
         <div className="mx-auto max-w-3xl text-center">
           <SectionLabel>{t('home.why.label')}</SectionLabel>

@@ -58,7 +58,7 @@ export default function TechnologyCursorShowcase() {
   }, [reduceMotion]);
 
   return (
-    <section className="tech-cursor-section bg-surface py-12 sm:py-16 lg:py-20" aria-labelledby={headingId}>
+    <section className="tech-cursor-section bg-transparent py-12 sm:py-16 lg:py-20" aria-labelledby={headingId}>
       <div className="container-hero">
         <h2 id={headingId} className="text-center text-[clamp(1.6rem,2vw+1rem,2.4rem)] font-bold text-heading">
           {t('home.showcase.heading')}

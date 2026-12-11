@@ -28,8 +28,7 @@ export default function PortfolioSection() {
   return (
     <section
       id="portfolio"
-      className="portfolio-section relative overflow-hidden bg-background pb-5 pt-4 sm:pb-6 sm:pt-5 lg:pb-7 lg:pt-6"
-      style={{ backgroundImage: 'var(--theme-section-gradient)' }}
+      className="portfolio-section relative overflow-hidden bg-transparent pb-5 pt-4 sm:pb-6 sm:pt-5 lg:pb-7 lg:pt-6"
       aria-labelledby={headingId}
     >
       <PortfolioDecor />

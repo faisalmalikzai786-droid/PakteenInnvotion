@@ -2,11 +2,30 @@
 
 ## Phase status
 
-**Phase 06.5.2 — Homepage visual asset integration: Implemented / awaiting visual approval**
+**Phase 06.6 — Service request page: Implemented / awaiting visual approval**
 
-Sample images are temporary. The leadership portrait is still available by setting `heroVisual` to `leadership` in `homepageMedia.js`. Phase 06.6 is **not** started.
+Homepage ambient background: one continuous light or dark canvas sits behind the homepage sections. Cards, the closing call to action, and the footer wave are unchanged. Awaiting visual approval.
 
-Contact, About, Portfolio, and Articles page layouts were not redesigned. The services catalog gained three entries so the homepage can link to detail pages. Phase 06.6 is **not** started.
+Sample images are temporary. The leadership portrait is still available by setting `heroVisual` to `leadership` in `homepageMedia.js`.
+
+Contact, About, Portfolio, and Articles page layouts were not redesigned in this phase. The service request page is a new route.
+
+## Phase 06.6 — Service request page
+
+- Route: `/:locale/request-service`
+- Header, mobile menu, homepage project buttons, the closing homepage call to action, and service request buttons open this page
+- A service detail link adds `?service={id}` and preselects that service
+- Contact links that are not request buttons still open the contact flow
+- The form has four steps, keeps answers in memory, and does not write personal details to localStorage
+- Files are checked locally and are not uploaded
+- Submit shows a development preview and does not claim the request was received or stored
+- Future adapter: `POST /api/v1/service-requests` in `frontend/src/services/serviceRequestApi.js`, with `serviceRequestBackendReady` false
+- Dari and Pashto copy for this page is a development draft and needs native-speaker review
+- Privacy acknowledgment links to the existing privacy placeholder
+- Browser check: all four steps, multi-select, detail-page preselection, review, and the preview confirmation were exercised in English. Dari and Pashto render right to left. Light and dark themes use the existing tokens. Page overflow was 0 at 360, 390, and 768, and the layout stayed inside the viewport at 1024, 1440, and 1920. The mobile step labels now fit in four columns.
+- localStorage after a completed preview contained only the existing theme and locale keys
+- The service detail helper sentence still describes the older contact destination. The button itself opens the request page
+- No test script exists in the frontend package
 
 ## Phase 06.5.2 — Homepage visual assets
 
@@ -59,7 +78,7 @@ Contact, About, Portfolio, and Articles page layouts were not redesigned. The se
 - The five current records remain draft placeholders. In development they can be previewed with a clear notice. A production build hides them and returns not-found for their URLs
 - Featured project, client facts, challenge, solution, features, technologies, results, and related services stay hidden until approved data exists
 - The gallery lightbox is available for images on a visible project. Current images are the existing labeled SVG placeholders
-- Request links go to the homepage contact form. No request is submitted
+- Request buttons now open the Phase 06.6 service request page. No request is submitted
 
 ## Phase 06.2 — Services
 

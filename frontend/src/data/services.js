@@ -6,9 +6,8 @@
  * features, benefits, solutions, technologies, faqs, and relatedProjectIds
  * stay empty until the client approves real offerings.
  *
- * Inquiry contract for a future request form:
- * `/?service={id}#contact-testimonials`
- * The current homepage form does not read `service` yet. Do not fake a submission.
+ * Inquiry links open `/:locale/request-service?service={id}`.
+ * The request page does not store or send the inquiry during the frontend phase.
  */
 
 import { buildLocalizedPath } from '../config/siteConfig';
@@ -192,6 +191,8 @@ export function getRelatedServices(service, limit = 3) {
 }
 
 export function getServiceInquiryHref(locale, serviceId) {
+  const path = buildLocalizedPath(locale, 'request-service');
+  if (!serviceId || serviceId === 'general') return path;
   const params = new URLSearchParams({ service: serviceId });
-  return `${buildLocalizedPath(locale)}?${params.toString()}#contact-testimonials`;
+  return `${path}?${params.toString()}`;
 }

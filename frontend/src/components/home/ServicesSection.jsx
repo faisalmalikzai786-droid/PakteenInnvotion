@@ -17,7 +17,7 @@ export default function ServicesSection() {
   return (
     <section
       id="services"
-      className="services-section relative overflow-hidden bg-background py-14 sm:py-16 lg:py-24"
+      className="services-section relative overflow-hidden bg-transparent py-14 sm:py-16 lg:py-24"
       aria-labelledby={headingId}
     >
       <div className="container-hero relative">

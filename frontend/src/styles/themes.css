@@ -46,7 +46,18 @@
   --theme-section-gradient: linear-gradient(180deg, #ffffff 0%, #f3f6fc 100%);
   --theme-section-gradient-soft: linear-gradient(180deg, #ffffff 0%, #f3f6fc 100%);
   --theme-hero-atmosphere: linear-gradient(105deg, #f3f6fc 0%, #ffffff 46%, #eef3fb 100%);
-  --theme-hero-fade-bottom: rgba(243, 246, 252, 0.72);
+  --theme-hero-fade-bottom: rgba(250, 251, 253, 0.72);
+
+  --ambient-canvas: #fafbfd;
+  --ambient-mist: #f3f6fc;
+  --ambient-blue: #e7efff;
+  --ambient-secondary: #fafbfd;
+  --ambient-atmosphere:
+    radial-gradient(ellipse 110% 48% at 0% 0%, color-mix(in srgb, var(--ambient-blue) 92%, transparent) 0%, transparent 70%),
+    radial-gradient(ellipse 80% 40% at 100% 10%, color-mix(in srgb, var(--color-cyan) 18%, transparent) 0%, transparent 66%),
+    radial-gradient(ellipse 120% 50% at 50% 46%, color-mix(in srgb, var(--ambient-blue) 62%, transparent) 0%, transparent 74%),
+    radial-gradient(ellipse 90% 38% at 0% 72%, color-mix(in srgb, var(--ambient-mist) 90%, transparent) 0%, transparent 70%),
+    radial-gradient(ellipse 85% 36% at 100% 88%, color-mix(in srgb, var(--color-pakteen-blue) 7%, transparent) 0%, transparent 68%);
 
   --focus-ring: 0 0 0 3px rgba(0, 73, 253, 0.4);
 }
@@ -100,6 +111,17 @@
   --theme-section-gradient-soft: linear-gradient(180deg, #1c2430 0%, #151a21 100%);
   --theme-hero-atmosphere: linear-gradient(105deg, #10141a 0%, #151a21 42%, #1c2840 100%);
   --theme-hero-fade-bottom: rgba(21, 26, 33, 0.72);
+
+  --ambient-canvas: #151a21;
+  --ambient-secondary: #111827;
+  --ambient-blue: #17284b;
+  --ambient-mist: #17284b;
+  --ambient-atmosphere:
+    radial-gradient(ellipse 110% 50% at 0% 0%, color-mix(in srgb, var(--ambient-blue) 90%, transparent) 0%, transparent 70%),
+    radial-gradient(ellipse 80% 42% at 100% 12%, color-mix(in srgb, var(--color-pakteen-blue) 20%, transparent) 0%, transparent 66%),
+    radial-gradient(ellipse 120% 48% at 48% 50%, color-mix(in srgb, var(--ambient-secondary) 72%, transparent) 0%, transparent 74%),
+    radial-gradient(ellipse 90% 40% at 100% 78%, color-mix(in srgb, var(--ambient-blue) 84%, transparent) 0%, transparent 70%),
+    radial-gradient(ellipse 80% 32% at 10% 100%, color-mix(in srgb, var(--color-cyan) 12%, transparent) 0%, transparent 68%);
 
   --color-background: var(--theme-bg);
   --color-off-white: var(--theme-bg-secondary);

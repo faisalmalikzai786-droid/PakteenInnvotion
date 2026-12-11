@@ -153,7 +153,7 @@ export default function HeroSection({ slides = heroSlides, autoplay = false }) {
         </div>
 
         {/* Soft rounded transition into page background */}
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-background/80 to-transparent sm:h-10" />
+        <div className="homepage-hero-fade pointer-events-none absolute inset-x-0 bottom-0 h-8 sm:h-10" />
 
         {showPagination ? (
           <div className="absolute inset-x-0 bottom-5 z-10 flex justify-center sm:bottom-6">

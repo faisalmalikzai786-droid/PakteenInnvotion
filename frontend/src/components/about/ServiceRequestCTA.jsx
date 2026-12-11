@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Send } from 'lucide-react';
 import { buildLocalizedPath } from '../../config/siteConfig';
+import { getServiceInquiryHref } from '../../data/services';
 
 export default function ServiceRequestCTA() {
   const { t } = useTranslation();
@@ -24,7 +25,7 @@ export default function ServiceRequestCTA() {
           {t('aboutPage.ctaBody')}
         </p>
         <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
-          <Link to={contactHref} className="btn-gold min-h-11">
+          <Link to={getServiceInquiryHref(locale, 'general')} className="btn-gold min-h-11">
             <Send className="h-4 w-4" aria-hidden="true" />
             <span>{t('nav.requestServices')}</span>
           </Link>

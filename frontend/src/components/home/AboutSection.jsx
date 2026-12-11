@@ -23,15 +23,9 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="about-section relative overflow-hidden bg-surface py-7 sm:py-8 lg:py-10"
+      className="about-section relative overflow-hidden bg-transparent py-7 sm:py-8 lg:py-10"
       aria-labelledby={headingId}
     >
-      {/* Subtle section atmosphere — soft pale-blue + upper-left gold accent */}
-      <div
-        className="pointer-events-none absolute inset-0"
-        style={{ backgroundImage: 'var(--theme-section-gradient)' }}
-        aria-hidden="true"
-      />
       <div
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_12%_18%,rgba(0,73,253,0.06)_0%,transparent_42%),radial-gradient(ellipse_at_88%_70%,color-mix(in_srgb,var(--theme-decoration)_90%,transparent)_0%,transparent_48%)]"
         aria-hidden="true"
